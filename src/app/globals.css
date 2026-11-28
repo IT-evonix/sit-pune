@@ -4159,15 +4159,17 @@ table {
 .campuslifeecard{
   width:31%;
   overflow: hidden;
-  margin:20px 0px 0px 0px;
+  margin:0px 0px 0px 0px;
 }
 .campuslifeecard .campusImage{
   overflow:hidden;
-  max-height:200px;
   border-radius:20px;
 }
 .campuslifeecard .campusImage img{
   transition-duration:0.7s;
+  max-height:200px;
+  min-height:200px;
+  object-fit:cover;
 }
 .campuslifeecard img:hover{
   overflow:hidden;
@@ -4428,8 +4430,19 @@ table {
   transition-duration:0.5s;
   transform: scale(1.2);
 }
-
-
+.achievementimgBox{
+  width:31%;
+}
+.achievementimgbox{
+  width:100%;
+}
+.achievementimgBox p{
+  width:100%;
+  margin:10px 0px 0px 0px;
+}
+.AchievementstabImages{
+  display:flex;
+}
 
 
 .AnnualSportsinner{
@@ -5515,9 +5528,9 @@ table {
 .monitoring_main .programme-list .programme-card {
     width: 48% !important;
 }
-.achievementimgbox {
+/* .achievementimgbox {
     width: 31%;
-}
+} */
 /*---------------- Campus Life Tab End Here --------------*/
 /*---------------- Academics Tab End Here --------------*/
 .libraryMainSec .library-contact-detail{
@@ -6525,9 +6538,13 @@ table {
   .achievementsGallery{
     gap: 15px;
     margin-top: 30px;
+    justify-content: space-between;
   }
-  .achievementimgbox {
+  /* .achievementimgbox {
       width: 48%;
+  } */
+  .achievementimgBox {
+    width: 48%;
   }
   .hostel-security-grid {
     grid-template-columns: 1fr !important;
@@ -6917,6 +6934,9 @@ table {
 .hostel-section + .hostel-section .hostel-image-box {
   order: -1;
 }
+.campuslifeecardmain{
+  gap: 16px;
+}
 /*--------------- Campus Life Tab Start Here ---------------*/
 /*--------------- Academics Tab Start Here ---------------*/
 .libraryMainSec .program_overview_right{
@@ -7012,7 +7032,10 @@ table {
 }
 .campuslifeecard{
   width: 100%;
-  margin: 10px 0px 0px 0px;
+}
+.campuslifeecard .campusImage img{
+  max-height: inherit;
+  min-height: inherit;
 }
 .achievementimgbox {
     width: 100%;
