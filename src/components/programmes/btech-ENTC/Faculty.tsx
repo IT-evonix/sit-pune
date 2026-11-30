@@ -1,19 +1,3 @@
-// import FacultyMain from '@/components/FacultyMain'
-// import React from 'react'
-
-// const faculty = () => {
-//   return (
-//     <div>
-//         <FacultyMain
-//             category="undergraduate"
-//             department="aiml"
-//         />
-//     </div>
-//   )
-// }
-
-// export default faculty
-
 import React from "react";
 import FacultyCard from "@/components/ui/FacultyCard";
 import { facultyentc } from "@/data/FacultyNew";
