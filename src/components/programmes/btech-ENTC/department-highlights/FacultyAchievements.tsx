@@ -5,7 +5,7 @@ const ENTCImages: MediaItem[] = [
  {
   id: 1,
   type: "image",
-  src: "/images/innerpages/programe/entc/faculty-achievements/faculty-achievements-1.webp",
+  src: "/images/innerpages/programe/entc/faculty-achievements/FacultyAchievement-1.webp",
 },
 {
   id: 2,

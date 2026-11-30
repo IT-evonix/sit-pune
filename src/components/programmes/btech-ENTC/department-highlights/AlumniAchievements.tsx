@@ -72,7 +72,11 @@ const ENTCImages: MediaItem[] = [
   type: "image",
   src: "/images/innerpages/programe/entc/alumni-achievments/alumni-achievements-14.webp",
 },
-
+{
+  id: 15,
+  type: "image",
+  src: "/images/innerpages/programe/entc/industry-insight-series/industry-insight-series-10.webp",
+},
  
 ];
 

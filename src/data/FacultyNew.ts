@@ -746,8 +746,7 @@ export const facultyentc: FacultyMember[] = [
     id: 5,
     name: "Dr Maha Veera Varaprasad Kantipudi",
     designation: "Professor",
-    photo:
-      "/images/innerpages/programe/entc/faculty/Prasad-Kantipudi.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Prasad-Kantipudi.webp",
     emails: ["prasad.kantipudi@sitpune.edu.in"],
     qualification: "Ph.D",
     links: {
@@ -849,8 +848,7 @@ export const facultyentc: FacultyMember[] = [
     id: 12,
     name: "Dr. Sankit Ramkrishna Kassa",
     designation: "Associate Professor",
-    photo:
-      "/images/innerpages/programe/entc/faculty/Sankit-Kassa.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Sankit-Kassa.webp",
     emails: ["sankit.kassa@sitpune.edu.in"],
     qualification: "B.E. M.Tech. Ph.D.",
     links: {
@@ -889,8 +887,7 @@ export const facultyentc: FacultyMember[] = [
     id: 15,
     name: "Dr. Chandan Choubey",
     designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/Chandan-Choubey.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Chandan-Choubey.webp",
     emails: ["-"],
     qualification: "-",
   },
@@ -927,8 +924,7 @@ export const facultyentc: FacultyMember[] = [
     id: 18,
     name: "Dr. Kunal Shejul",
     designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/Kunal-Shejul.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Kunal-Shejul.webp",
     emails: ["-"],
     qualification: "-",
   },
@@ -1021,8 +1017,7 @@ export const facultyentc: FacultyMember[] = [
     id: 25,
     name: "Dr. Sumit Gupta",
     designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/Sumit-Gupta.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Sumit-Gupta.webp",
     emails: ["-"],
     qualification: "-",
   },
@@ -1086,29 +1081,35 @@ export const facultyentc: FacultyMember[] = [
   {
     id: 30,
     name: "Dr. Suverna Sengar",
-    designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/women-photo.webp",
-    emails: ["-"],
-    qualification: "-",
+    designation: "Assistant Professor",
+    photo: "/images/innerpages/programe/entc/faculty/Suverna-Sengar.webp",
+    emails: ["suverna.sengar@sitpune.edu.in"],
+    qualification: "Ph.D., M.Tech., B.Tech.",
+    links: {
+      linkedin: "https://www.linkedin.com/in/akashkumarbhoi/",
+      googleScholar: "https://scholar.google.co.in/citations?user=1pFjkMsAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=56441729400",
+      orcid: "https://orcid.org/0000-0003-2759-3224",
+    },
   },
   {
     id: 31,
     name: "Dr. Shailesh Kumar",
     designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/men-photo.webp",
-    emails: ["-"],
     qualification: "-",
+    photo: "/images/innerpages/programe/entc/faculty/men-photo.webp",
+    emails: ["-"],
   },
   {
     id: 32,
     name: "Prof. Rahul Aggarwal",
-    designation: "-",
-    photo:
-      "/images/innerpages/programe/entc/faculty/men-photo.webp",
-    emails: ["-"],
-    qualification: "-",
+    designation: "Professor of Practice",
+    qualification: "BE, MBA",
+    photo: "/images/innerpages/programe/entc/faculty/Rahul-Aggarwal.webp",
+    emails: ["rahul.aggarwal@sitpune.edu.in"],
+    links: {
+      orcid: "https://orcid.org/0009-0004-4301-643X",
+    },
   },
 ];
 
