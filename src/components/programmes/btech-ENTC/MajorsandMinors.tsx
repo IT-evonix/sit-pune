@@ -30,7 +30,7 @@ const MajorsandMinors = () => {
   return (
     <div className="main_content">
       <div className="heading innerpageheading">
-        Majors and Minors
+        Honours and Minors
       </div>
       <div className="MajorsandMinors_box">
         {/* <Image

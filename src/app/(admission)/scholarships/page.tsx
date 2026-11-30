@@ -7,6 +7,7 @@ import ScholarshipAchievements2023_24 from "@/components/admission/scholarship/s
 import ScholarshipAchievements2022_23 from "@/components/admission/scholarship/scholarship-achievements/ScholarshipAchievements2022_23";
 import ScholarshipAchievements2021_22 from "@/components/admission/scholarship/scholarship-achievements/ScholarshipAchievements2021_22";
 import ScholarshipAchievements2020_21 from "@/components/admission/scholarship/scholarship-achievements/ScholarshipAchievements2020_21";
+import ScholarshipachievementsImages from "@/components/admission/scholarship/scholarship-achievements/ScholarshipachievementsImages";
 
 const Admissionpage = () => {
   const tabs = [
@@ -19,6 +20,11 @@ const Admissionpage = () => {
       id: "scholarship-achievements",
       title: "Scholarship Achievements",
       subTabs: [
+        {
+          id: "scholarshipachievementsImages",
+          title: "Scholarship Achievements",
+          content: <ScholarshipachievementsImages />,
+        },
         {
           id: "scholarshipachievements2025-26",
           title: "2025-26",

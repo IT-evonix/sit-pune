@@ -26,7 +26,7 @@ const ENTCPage = () => {
     },
     {
       id: "Majors and Minors",
-      title: "Majors and Minors",
+      title: "Honours and Minors",
       content: <MajorsandMinors />,
     },
     {

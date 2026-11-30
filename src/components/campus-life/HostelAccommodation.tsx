@@ -7,13 +7,24 @@ const HostelAccommodation = () => {
       <div className="hosteltopinner">
         <div className="row">
           <div className="col-md-6">
-            <div className="heading innerpageheading">Hostel Facility of SIT Pune</div>
+            <div className="heading innerpageheading">
+              Hostel Facility of SIT Pune
+            </div>
             <div className="subheading18">
               Safe, Comfortable and Student-Friendly Accommodation
             </div>
-            <p>The Institute has seven hostels. There are three blocks of girls and four blocks for boys.</p>
-            <p>The hostel rooms are spacious with natural light and ventilation. Each room has an attached toilet and bathroom.</p>
-            <p className="m-0">Each student is provided with a steel cot, a study table and chair and a mattress.</p>
+            <p>
+              The Institute has seven hostels. There are three blocks of girls
+              and four blocks for boys.
+            </p>
+            <p>
+              The hostel rooms are spacious with natural light and ventilation.
+              Each room has an attached toilet and bathroom.
+            </p>
+            <p className="m-0">
+              Each student is provided with a steel cot, a study table and chair
+              and a mattress.
+            </p>
           </div>
           <div className="col-md-6">
             <Image
@@ -137,66 +148,54 @@ const HostelAccommodation = () => {
           </div>
         </div>
       </section>
-      <div className="achievementsGallery">
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/hostel/hostel-1.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
+      <div className="campuslifeecardmain mt-4 mt-sm-5">
+        <div className="campuslifeecard">
+          <div className="campusImage">
+            <Image
+              src="/images/campus-life/hostel/hostel-1.webp"
+              alt="Achievements image"
+              width={1200}
+              height={800}
+              className="img-fluid"
+              priority
+            />
+          </div>
         </div>
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/hostel/hostel-2.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
+        <div className="campuslifeecard">
+          <div className="campusImage">
+            <Image
+              src="/images/campus-life/hostel/hostel-2.webp"
+              alt="Achievements image"
+              width={1200}
+              height={800}
+              className="img-fluid"
+              priority
+            />
+          </div>
         </div>
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/hostel/hostel-3.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
+        <div className="campuslifeecard">
+          <div className="campusImage">
+            <Image
+              src="/images/campus-life/hostel/hostel-3.webp"
+              alt="Achievements image"
+              width={1200}
+              height={800}
+              className="img-fluid"
+              priority
+            />
+          </div>
         </div>
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/hostel/hostel-4.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
-        </div>
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/sports/achievements1.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
-        </div>
-        <div className="achievementimgbox">
-          <Image
-            src="/images/campus-life/sports/achievements1.webp"
-            alt="Sports images"
-            width={600}
-            height={1068}
-            className="img-fluid"
-            priority
-          />
+        <div className="campuslifeecard">
+          <div className="campusImage">
+            <Image
+              src="/images/campus-life/hostel/hostel-4.webp"
+              alt="Achievements image"
+              width={1200}
+              height={800}
+              className="img-fluid"
+              priority
+            />
+          </div>
         </div>
       </div>
     </div>
