@@ -715,7 +715,7 @@ export const facultyentc: FacultyMember[] = [
     id: 3,
     name: "Dr. Harikrishnan R",
     designation: "Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Harikrishnan-R.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Harikrishnan-R-entc.webp",
     emails: ["harikrishnan.r@sitpune.edu.in"],
     qualification: "B.E., M.E., M.Tech., PhD",
     links: {
@@ -761,7 +761,7 @@ export const facultyentc: FacultyMember[] = [
     id: 6,
     name: "Dr. Mangal Singh",
     designation: "Associate Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Mangal-Singh.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Mangal-Singh-entc.webp",
     emails: ["mangal.singh@sitpune.edu.in"],
     qualification: "PhD",
     links: {
@@ -776,7 +776,7 @@ export const facultyentc: FacultyMember[] = [
     id: 7,
     name: "Dr. Paresh Nasikkar",
     designation: "Associate Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Paresh-Nasikkar.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Paresh-Nasikkar-entc.webp",
     emails: ["paresh.nasikkar@sitpune.edu.in"],
     qualification: "BE MS PhD",
     links: {
@@ -790,7 +790,7 @@ export const facultyentc: FacultyMember[] = [
     id: 8,
     name: "Dr. Aditya Jain",
     designation: "Associate Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Aditya-Jain.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Aditya-Jain-entc.webp",
     emails: ["aditya.j@sitpune.edu.in"],
     qualification: "PhD; Postdoctoral Fellowship",
     links: {
@@ -805,7 +805,7 @@ export const facultyentc: FacultyMember[] = [
     id: 9,
     name: "Dr. Marshiana D",
     designation: "Associate Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Marshiana-D.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Marshiana-D-entc.webp",
     emails: ["marshiana.d@sitpune.edu.in"],
     qualification: "B.E. M.Tech. Ph.D.",
     links: {
@@ -818,7 +818,7 @@ export const facultyentc: FacultyMember[] = [
     id: 10,
     name: "Dr. Anurag Mahajan",
     designation: "Associate Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Anurag-Mahajan.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Anurag-Mahajan-entc.webp",
     emails: ["anurag.mahajan@sitpune.edu.in"],
     qualification: "PhD",
     links: {
@@ -833,7 +833,7 @@ export const facultyentc: FacultyMember[] = [
     name: "Priyanka Tupe Waghmare",
     designation: "Associate Professor",
     photo:
-      "/images/innerpages/programe/entc/faculty/Priyanka-Tupe-Waghmare.webp",
+      "/images/innerpages/programe/entc/faculty/Priyanka-Tupe-Waghmare-entc.webp",
     emails: ["priyanka.tupe@sitpune.edu.in"],
     qualification: "Ph.D., M.E., M.B.S.",
     links: {
@@ -861,7 +861,7 @@ export const facultyentc: FacultyMember[] = [
     id: 13,
     name: "Dr. Shilpa Hudnurkar",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Shilpa-Hudnurkar.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Shilpa-Hudnurkar-entc.webp",
     emails: ["shilpa.hudnurkar@sitpune.edu.in"],
     qualification: "B.E. M.Tech. Ph.D.",
     links: {
@@ -874,7 +874,7 @@ export const facultyentc: FacultyMember[] = [
     id: 14,
     name: "Dr. Shripad V Deshpande",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Shripad-Deshpande.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Shripad-Deshpande-entc.webp",
     emails: ["shripad.deshpande@sitpune.edu.in"],
     qualification: "B.Sc(Engg). M.Tech. Ph.D.",
     links: {
@@ -895,7 +895,7 @@ export const facultyentc: FacultyMember[] = [
     id: 16,
     name: "Dr. Snehal Bhosale",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Snehal-Bhosale.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Snehal-Bhosale-entc.webp",
     emails: ["snehal.bhosale@sitpune.edu.in"],
     qualification: "PhD",
     links: {
@@ -910,7 +910,7 @@ export const facultyentc: FacultyMember[] = [
     id: 17,
     name: "Dr. Jayshree Ashok Pande",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Jayshree-Pande.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Jayshree-Pande-entc.webp",
     emails: ["jayshree.pande@sitpune.edu.in"],
     qualification: "B.E. M.E. Ph.D.",
     links: {
@@ -932,7 +932,7 @@ export const facultyentc: FacultyMember[] = [
     id: 19,
     name: "Dr. Mousumi Bhanja",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Mousumi-Bhanja.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Mousumi-Bhanja-entc.webp",
     emails: ["mousumi.bhanja@sitpune.edu.in"],
     qualification: "B.Tech. M.Tech. Ph.D.",
     links: {
@@ -963,7 +963,7 @@ export const facultyentc: FacultyMember[] = [
     id: 21,
     name: "Dr. Saurabh Nagar",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Saurabh-Nagar.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Saurabh-Nagar-entc.webp",
     emails: ["saurabh.nagar@sitpune.edu.in"],
     qualification: "B.Tech, PhD.",
     links: {
@@ -991,7 +991,7 @@ export const facultyentc: FacultyMember[] = [
     id: 23,
     name: "Sushma Parihar",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Sushma-Parihar.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Sushma-Parihar-entc.webp",
     emails: ["sushmap@sitpune.edu.in"],
     qualification: "Ph.D, M.Tech, B.Tech",
     links: {
@@ -1006,7 +1006,7 @@ export const facultyentc: FacultyMember[] = [
     id: 24,
     name: "Dr. Amar Choudhary",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Amar-Choudhary.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Amar-Choudhary-entc.webp",
     emails: ["amar.choudhary@sitpune.edu.in"],
     qualification: "PhD",
     links: {
@@ -1025,7 +1025,7 @@ export const facultyentc: FacultyMember[] = [
     id: 26,
     name: "Dr. Shahid Aziz",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Shahid-Aziz.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Shahid-Aziz-entc.webp",
     emails: ["shahid.aziz@sitpune.edu.in"],
     qualification: "B.E. M.Tech. Ph.D.",
     links: {
@@ -1038,7 +1038,7 @@ export const facultyentc: FacultyMember[] = [
     id: 27,
     name: "Dr Vaishali Baste",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Vaishali-Baste.webp",
+    photo: "/images/innerpages/programe/entc/faculty/Vaishali-Baste-entc.webp",
     emails: ["vaishali.baste@sitpune.edu.in"],
     qualification: "B.E. M.E. Ph.D.",
     links: {
