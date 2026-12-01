@@ -57,11 +57,11 @@ export default function ResearchCentresPage() {
                 tabIndex={0}
               >
                 <div className="Researchinner">
-                  <div className="row">
-                    <div className="col-md-7">
+                  <div className="row flex-column-reverse flex-lg-row">
+                    <div className="col-lg-7">
                       <div className="heading innerpageheading">
                         Symbiosis Centre for Waste Resource Management{" "}
-                        <span>(SCAAI)</span>
+                        <span>(SCWRM)</span>
                       </div>
                       <p>
                         The centre promotes inter- and multi-disciplinary
@@ -109,13 +109,13 @@ export default function ResearchCentresPage() {
                         </Link>
                       </div>
                     </div>
-                    <div className="col-md-5">
+                    <div className="col-lg-5">
                       <Image
                         src="/images/innerpages/reserch/Recycling-Ecosystem-Infographic-Photoroom.png"
                         alt="infrastructure"
                         width={1400}
                         height={522}
-                        className="img-fluid d-none d-md-block"
+                        className="img-fluid "
                       />
                     </div>
                   </div>
@@ -130,8 +130,8 @@ export default function ResearchCentresPage() {
                 tabIndex={0}
               >
                 <div className="Researchinner">
-                  <div className="row">
-                    <div className="col-md-7">
+                  <div className="row flex-column-reverse flex-lg-row">
+                    <div className="col-lg-7">
                       <div className="heading innerpageheading">
                         Symbiosis Center for Nanoscience and Nanotechnology{" "}
                         <span>(SCNN)</span>
@@ -155,13 +155,13 @@ export default function ResearchCentresPage() {
                         </Link>
                       </div>
                     </div>
-                    <div className="col-md-5">
+                    <div className="col-lg-5">
                       <Image
                         src="/images/innerpages/reserch/nanotechnology.webp"
                         alt="infrastructure"
                         width={1400}
                         height={522}
-                        className="img-fluid d-none d-md-block"
+                        className="img-fluid "
                       />
                     </div>
                   </div>
@@ -176,8 +176,8 @@ export default function ResearchCentresPage() {
                 tabIndex={0}
               >
                 <div className="Researchinner">
-                  <div className="row">
-                    <div className="col-md-7">
+                  <div className="row flex-column-reverse flex-lg-row">
+                    <div className="col-lg-7">
                       <div className="heading innerpageheading">
                         Symbiosis Centre for Applied Artificial Intelligence{" "}
                         <span>(SCAAI)</span>
@@ -205,13 +205,13 @@ export default function ResearchCentresPage() {
                         </Link>
                       </div>
                     </div>
-                    <div className="col-md-5">
+                    <div className="col-lg-5">
                       <Image
                         src="/images/innerpages/reserch/SCAAI.webp"
                         alt="infrastructure"
                         width={1400}
                         height={522}
-                        className="img-fluid d-none d-md-block"
+                        className="img-fluid "
                       />
                     </div>
                   </div>

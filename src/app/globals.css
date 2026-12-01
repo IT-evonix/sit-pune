@@ -5274,6 +5274,12 @@ table {
 .Researchinner{
   padding:20px 0px;
 }
+.Researchinner p{
+  text-align: justify;
+}
+.Researchinner .wastemanagementtext{
+  text-align: start;
+}
 .wastemanagement{
   display:flex;
   gap:10px;
@@ -6155,6 +6161,22 @@ table {
     padding: 100px 0 0 0;
   }
   /* ------------- Contact Us End Here ------------- */
+  /*--------------- Research tab Start Here ---------------*/
+  .reaserchMain{
+    padding: 30px 0px; 
+  }
+  .Researchinner {
+    padding: 0px 0px;
+  }
+  .chartBoxmain{
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+  .chartBox{
+    padding:10px;
+    border-radius: 10px;
+  }
+  /*--------------- Research tab End Here ---------------*/
 /*---------- Inner Page Start Here ----------*/
 }
 @media (max-width: 767.98px) {
@@ -7038,6 +7060,15 @@ table {
   width: 90%;
 }
 /* ------------ Contact Us End Here ------------- */
+/*--------------- Research tab Start Here ---------------*/
+.wastemanagementBox{
+  width:100%; 
+}
+.Innerpage_main {
+  padding: 30px 0px;
+}
+/*--------------- Research tab End Here ---------------*/
+
 }
 
 @media (max-width: 479.98px) {
