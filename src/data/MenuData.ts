@@ -282,6 +282,35 @@ export const menuData: NavMenu[] = [
   //   href: "/",
   // },
 
+  {
+    id: 4,
+    title: "Research",
+    hasMegaMenu: true,
+    columns: [
+      {
+        id: 1,
+        heading: "Research",
+        links: [
+          {
+            id: 1,
+            title: "Research Centres",
+            href: "/",
+          },
+          {
+            id: 2,
+            title: "Research Publications and Patents",
+            href: "/",
+          },
+          {
+            id: 3,
+            title: "Research Seminars and Conferences Organized",
+            href: "/",
+          },
+        ],
+      },
+    ],
+  },
+
   // {
   //   id: 5,
   //   title: "Campus Life",
@@ -519,6 +548,7 @@ export const menuData: NavMenu[] = [
   //     },
   //   ],
   // },
+
   {
     id: 8,
     title: "Founder Stories",

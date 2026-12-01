@@ -1,0 +1,185 @@
+/* Popup Overlay */
+.website-popup-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.75);
+}
+/* Popup Box */
+.website-popup-box {
+  position: relative;
+  width: 100%;
+  max-width: 750px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 60px rgba(0, 0, 0, 0.25);
+  animation: websitePopupAnimation 0.35s ease;
+}
+/* Close Button */
+.website-popup-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 50%;
+  background: #f1f1f1;
+  color: #222222;
+  font-size: 30px;
+  line-height: 1;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.website-popup-close:hover {
+  background: #c4161c;
+  color: #ffffff;
+}
+/* Content */
+.website-popup-content {
+  padding: 20px 20px 25px;
+}
+.website-popup-content .heading {
+  margin: 0 0 25px;
+  font-size: 25px;
+  color: #c4161c;
+  text-align: center;
+  font-family: 'Metropolis-Bold';
+}
+.website-popup-content h3 {
+  margin: 0 0 20px;
+  font-size: 20px;
+  color: #222222;
+  text-align: center;
+}
+.website-popup-description {
+  font-size: 15px;
+  text-align: justify;
+}
+.website-popup-description p {
+  margin: 0 0 15px;
+}
+.website-popup-description p:last-child {
+  margin-bottom: 0;
+}
+.website-popup-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 25px;
+  padding: 13px 30px;
+  min-height: 48px;
+  border: none;
+  border-radius: 5px;
+  background: #c4161c;
+  color: #ffffff;
+  font-size: 15px;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+.website-popup-btn:hover {
+  background: #9f1015;
+  color: #ffffff;
+}
+/* Caution Popup */
+.caution-popup .website-popup-content .heading {
+  border-bottom: 1px solid #c4161c;
+  padding-bottom: 10px;
+}
+/* Admission Popup */
+.admission-popup {
+  max-width: 950px;
+}
+.admission-popup .website-popup-content {
+  text-align: center;
+}
+.admission-popup table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.admission-popup th{
+  font-family: 'Metropolis-SemiBold';
+}
+.admission-popup th,
+.admission-popup td {
+  padding: 12px;
+  border: 1px solid #dddddd;
+}
+.admission-popup th {
+  background: #f1f1f1;
+}
+.admission-popup td a {
+  color: #c4161c;
+  text-decoration:none;
+  line-height: normal;
+  font-family: 'Metropolis-SemiBold';
+}
+/* Popup Animation */
+@keyframes websitePopupAnimation {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.96);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+/* Responsive */
+@media (max-width: 767px) {
+  .website-popup-overlay {
+    padding: 15px;
+  }
+  .website-popup-box {
+    max-width: 100%;
+    max-height: 85vh;
+    border-radius: 10px;
+  }
+  .website-popup-content {
+    padding: 30px 22px 25px;
+  }
+  .website-popup-content h2 {
+    font-size: 23px;
+  }
+  .website-popup-content h3 {
+    font-size: 18px;
+  }
+  .website-popup-description {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .website-popup-close {
+    top: 3px;
+    right: 3px;
+    width: 25px;
+    height: 25px;
+    font-size: 24px;
+  }
+  .website-popup-btn {
+    width: 100%;
+    padding: 12px 20px;
+  }
+  .admission-popup th,
+  .admission-popup td {
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .website-popup-content .heading {
+    font-size: 21px;
+  }
+}
