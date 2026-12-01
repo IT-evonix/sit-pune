@@ -15,38 +15,66 @@ interface ProgrammeItem {
 const programmeData: ProgrammeItem[] = [
   {
     id: 1,
-    title: "B.Tech AIML Program Structure (Provisional)",
+    title: "B.Tech CE Program Structure",
     batch: "2026-30",
     pdfUrl:
-      "/pdf/programmes/btech-AI/program-structure/B.Tech-AIML-2026-30-Program-Structure-Provisional.pdf",
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-CE_2026-2030.pdf",
   },
   {
     id: 2,
-    title: "B.Tech AIML Program Structure",
+    title: "B.Tech CE Program Structure",
     batch: "2025-2029",
     pdfUrl:
-      "/pdf/programmes/btech-AI/program-structure/B.Tech-AIML-2025-29-Program-Structure.pdf",
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_25-2029.pdf",
   },
   {
     id: 3,
-    title: "B.Tech AIML Program Structure",
+    title: "B.Tech CE Program Structure",
     batch: "2024-2028",
     pdfUrl:
-      "/pdf/programmes/btech-AI/program-structure/B.Tech-AIML-2024-28-Program-Structure.pdf",
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_24-2028.pdf",
   },
   {
     id: 4,
-    title: "B.Tech AIML Program Structure",
+    title: "B.Tech CE Program Structure",
     batch: "2023-2027",
     pdfUrl:
-      "/pdf/programmes/btech-AI/program-structure/B.Tech-AIML-2023-27-Program-Structure.pdf",
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_23-2027.pdf",
   },
   {
     id: 5,
-    title: "B.Tech AIML Program Structure",
+    title: "B.Tech CE Program Structure",
     batch: "2022-2026",
     pdfUrl:
-      "/pdf/programmes/btech-AI/program-structure/B.Tech-AIML-2022-26-Program-Structure.pdf",
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_22-2026.pdf",
+  },
+  {
+    id: 6,
+    title: "B.Tech CE Program Structure",
+    batch: "2021-2025",
+    pdfUrl:
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_21-2025.pdf",
+  },
+  {
+    id: 7,
+    title: "B.Tech CE Program Structure",
+    batch: "2020-2024",
+    pdfUrl:
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_20-2024.pdf",
+  },
+  {
+    id: 8,
+    title: "B.Tech CE Program Structure",
+    batch: "2019-2023",
+    pdfUrl:
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_19-2023.pdf",
+  },
+  {
+    id: 9,
+    title: "B.Tech CE Program Structure",
+    batch: "2018-2022",
+    pdfUrl:
+      "/pdf/programmes/btech-civil-engineering/curriculum/BTech-Civil-Engineering_18-2022.pdf",
   },
 ];
 
@@ -61,10 +89,10 @@ export default function ProgrammeStructurePage() {
     <div>
       <div className="main_content">
         <div className="programme-wrapper">
-          {/* <div className="heading innerpageheading">Curriculum</div> */}
-          <p>Coming Soon</p>
+          <div className="heading innerpageheading">Curriculum</div>
+          {/* <p>Coming Soon</p> */}
           {/* List */}
-          <div className="programme-list d-none">
+          <div className="programme-list">
             {programmeData.map((item) => (
               <div
                 key={item.id}
