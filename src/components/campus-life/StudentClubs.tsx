@@ -50,13 +50,13 @@ const programmeData: ProgrammeItem[] = [
     id: 7,
     title: "Developer Student Club",
     pdfUrl:
-      "/",
+      "/pdf/campus-life/student-clubs/Developer-Students-Club_1.pdf",
   },
   {
     id: 8,
     title: "EPIC",
     pdfUrl:
-      "/",
+      "/pdf/campus-life/student-clubs/EPIC_1.pdf",
   },
   {
     id: 9,
@@ -80,7 +80,7 @@ const programmeData: ProgrammeItem[] = [
     id: 12,
     title: "Rotonity Club",
     pdfUrl:
-      "/",
+      "/pdf/campus-life/student-clubs/Rotonity-Club_1.pdf",
   },
   {
     id: 13,
@@ -98,43 +98,43 @@ const programmeData: ProgrammeItem[] = [
     id: 15,
     title: "IEEE",
     pdfUrl:
-      "/",
+      "#",
   },
   {
     id: 16,
-    title: "Symbiosis Quantum Club",
+    title: "Literary Club",
     pdfUrl:
-      "/",
+      "/pdf/campus-life/student-clubs/Literary-Club.pdf",
   },
   {
     id: 17,
     title: "FOSS Club",
     pdfUrl:
-      "/",
+      "#",
   },
   {
     id: 18,
     title: "Antariksh-Space & Astronomy Club",
     pdfUrl:
-      "/",
+      "/pdf/campus-life/student-clubs/Antariksh-Space-Astronomy-Club_1.pdf",
   },
   {
     id: 19,
     title: "Electronics Design Club (EDC)",
     pdfUrl:
-      "/",
+      "#",
   },
   {
     id: 20,
     title: "Symbiosis Economics Club",
     pdfUrl:
-      "/",
+      "#",
   },
   {
     id: 21,
     title: "CBC Club",
     pdfUrl:
-      "/",
+      "#",
   },
   {
     id: 22,
@@ -142,7 +142,30 @@ const programmeData: ProgrammeItem[] = [
     pdfUrl:
       "/pdf/campus-life/student-clubs/Quantum-Club.pdf",
   },
-
+  {
+    id: 23,
+    title: "Photography Club",
+    pdfUrl:
+      "/pdf/campus-life/student-clubs/Photography-Club.pdf",
+  },
+  {
+    id: 24,
+    title: "Soul to Sole Club",
+    pdfUrl:
+      "/pdf/campus-life/student-clubs/Soul-to-Sole-Club.pdf",
+  },
+  {
+    id: 25,
+    title: "Symbiosis Music Society",
+    pdfUrl:
+      "/pdf/campus-life/student-clubs/Symbiosis-Music-Society.pdf",
+  },
+  {
+    id: 26,
+    title: "TED club",
+    pdfUrl:
+      "/pdf/campus-life/student-clubs/TED-Club.pdf",
+  },
 ];
 
 const StudentClubs = () => {

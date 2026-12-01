@@ -196,7 +196,7 @@ export default function WebsitePopups({
                   </p>
                 </div>
               ) : (
-                <table>
+                <table className="student_project_table">
                   <thead>
                     <tr>
                       <th>Program</th>

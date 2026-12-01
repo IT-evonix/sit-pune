@@ -81,7 +81,7 @@ const page = () => {
                     <div className="profile_card">
                       <div className="profile_photo">
                         <Image
-                          src="/images/innerpages/founder-stories/Bhavna-Ambudkar.webp"
+                          src="/images/innerpages/founder-stories/Bhavana-Ambudkar.webp"
                           alt="Students"
                           width={200}
                           height={200}
@@ -125,7 +125,7 @@ const page = () => {
                 <div className="career_opportunities_images">
                   <div className="career_opportunities_img ">
                     <Image
-                      src="/images/innerpages/founder-stories/career_opportunities1.webp"
+                      src="/images/innerpages/founder-stories/AICTEIdeaLab1.webp"
                       alt="Students"
                       width={400}
                       height={250}
@@ -143,7 +143,7 @@ const page = () => {
                   </div>
                   <div className="career_opportunities_img ">
                     <Image
-                      src="/images/innerpages/founder-stories/career_opportunities1.webp"
+                      src="/images/innerpages/founder-stories/AICTEIdeaLab2.webp"
                       alt="Students"
                       width={400}
                       height={250}
