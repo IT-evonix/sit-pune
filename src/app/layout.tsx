@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 // import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./css/WebsitePopups.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "@fancyapps/ui/dist/fancybox/fancybox.css";
 import StickyLinks from "@/components/StickyLinks";
+
+import WebsitePopups from "@/components/WebsitePopups";
 
 
 export const metadata: Metadata = {
@@ -19,16 +22,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    
     <html
       lang="en"
     >
       <body className="min-h-full flex flex-col">
-       <Header />
-       <StickyLinks />
-        {children}
-        <Footer />
-        </body>
+        <WebsitePopups>
+          <Header />
+          <StickyLinks />
+          {children}
+          <Footer />
+        </WebsitePopups>
+      </body>
     </html>
   );
 }
