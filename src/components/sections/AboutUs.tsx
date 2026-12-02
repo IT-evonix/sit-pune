@@ -19,7 +19,7 @@ const aboutus = () => {
             </p>
             <Rounded_CTA
               label="Explore More"
-              link="/"
+              link="/sitian-voices"
               bgColor="transparent"
               textColor="#10467F"
               borderColor="#10467F"

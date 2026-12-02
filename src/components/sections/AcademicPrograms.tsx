@@ -2,6 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Autoplay } from "swiper/modules";
 
@@ -14,6 +15,7 @@ export type Program = {
   name: string;
   icon: string;
   levels: string[];
+  href?: string;
 };
 
 export const programData = {
@@ -21,44 +23,44 @@ export const programData = {
     {
       id: 1,
       name: "Artificial Intelligence and Machine Learning",
-      // icon: "/images/home/ai.svg",
       icon: "/images/home/programs-icons/AIML-2.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/artificial-intelligence-machine-learning",
     },
     {
       id: 2,
       name: "Civil Engineering",
-      // icon: "/images/home/Civil-Engineering.svg",
       icon: "/images/home/programs-icons/CIVIL.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/btech-civil-engineering",
     },
     {
       id: 3,
       name: "Computer Science and Engineering",
-      // icon: "/images/home/Computer-Science.svg",
       icon: "/images/home/programs-icons/CSE.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/btech-computer-science-engineering",
     },
     {
       id: 4,
       name: "Electronics and Telecommunication Engineering",
-      // icon: "/images/home/Electronics.svg",
       icon: "/images/home/programs-icons/E&TC.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/btech-electronic-telecommunications",
     },
     {
       id: 5,
-      name: "Computer Science and Engineering",
-      // icon: "/images/home/Computer-Science.svg",
+      name: "Mechanical Engineering",
       icon: "/images/home/programs-icons/Mechanical-Engineering.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/btech-mechanical-engineering",
     },
     {
       id: 6,
-      name: "Electronics & Telecommunication",
-      // icon: "/images/home/Electronics.svg",
+      name: "Robotics and Artificial Intelligence",
       icon: "/images/home/programs-icons/Roboticsan-artificial-Intelligence.webp",
       levels: ["B.Tech", "M.Tech", "PhD"],
+      href: "/programmes/btech/btech-robotics-artificial-intelligence",
     },
   ],
   PG: [
@@ -67,46 +69,53 @@ export const programData = {
       name: "Artificial Intelligence and Machine Learning",
       icon: "/images/home/programs-icons/M-tech-AIML.webp",
       levels: ["M.Tech", "PhD"],
+      href: "/programmes/btech/artificial-intelligence-machine-learning",
     },
     {
       id: 2,
       name: "Automotive Technology",
       icon: "/images/home/programs-icons/Automotive-Technology.webp",
       levels: ["M.Tech", "PhD"],
+      href: "/programmes/btech/btech-mechanical-engineering",
     },
     {
       id: 3,
       name: "Robotics and Artificial Intelligence",
       icon: "/images/home/programs-icons/Robotics-and-AI.webp",
       levels: ["M.Tech", "PhD"],
+      href: "/programmes/btech/btech-robotics-artificial-intelligence",
     },
   ],
   DualDegree: [
     {
       id: 1,
       name: "B.Tech + M.Tech (Computer Science)",
-      icon: "/images/home/ai.svg",
+      icon: "/images/home/programs-icons/CSE.webp",
       levels: ["DualDegree"],
+      href: "/programmes/btech/btech-computer-science-engineering",
     },
     {
       id: 2,
       name: "B.Tech + M.Tech (Artificial Intelligence)",
-      icon: "/images/home/ai.svg",
+      icon: "/images/home/programs-icons/AIML-2.webp",
       levels: ["DualDegree"],
+      href: "/programmes/btech/artificial-intelligence-machine-learning",
     },
   ],
   DOCTORAL: [
     {
       id: 1,
       name: "PhD - Computer Science",
-      icon: "/images/home/ai.svg",
+      icon: "/images/home/programs-icons/CSE.webp",
       levels: ["PhD"],
+      href: "/programmes/btech/btech-computer-science-engineering",
     },
     {
       id: 2,
       name: "PhD - Electronics & Communication",
-      icon: "/images/home/ai.svg",
+      icon: "/images/home/programs-icons/E&TC.webp",
       levels: ["PhD"],
+      href: "/programmes/btech/btech-electronic-telecommunications",
     },
   ],
 };
@@ -199,7 +208,7 @@ export function ProgramSlider({ data }: { data: Program[] }) {
   return (
     <div className="mt-4 mt-lg-5">
       <Swiper
-        modules={[Navigation]}
+        modules={[Navigation, Autoplay]}
         spaceBetween={25}
         slidesPerView={1}
         loop={showNav}
@@ -223,9 +232,9 @@ export function ProgramSlider({ data }: { data: Program[] }) {
           1200: { slidesPerView: 4 },
         }}
       >
-        {data.map((program) => (
-          <SwiperSlide key={program.id}>
-            <div className="ProgramsCard">
+        {data.map((program) => {
+          const cardContent = (
+            <>
               <div className="IconBox">
                 <Image
                   src={program.icon}
@@ -245,18 +254,46 @@ export function ProgramSlider({ data }: { data: Program[] }) {
                 ))}
               </div>
 
-              <a href="#" className="exploreMorelink">
-                Explore More
-                <Image
-                  src="/images/home/right-arrow.svg"
-                  alt="arrow"
-                  width={16}
-                  height={16}
-                />
-              </a>
-            </div>
-          </SwiperSlide>
-        ))}
+              {program.href ? (
+                <span className="exploreMorelink">
+                  Explore More
+                  <Image
+                    src="/images/home/right-arrow.svg"
+                    alt="arrow"
+                    width={16}
+                    height={16}
+                  />
+                </span>
+              ) : (
+                <a href="#" className="exploreMorelink">
+                  Explore More
+                  <Image
+                    src="/images/home/right-arrow.svg"
+                    alt="arrow"
+                    width={16}
+                    height={16}
+                  />
+                </a>
+              )}
+            </>
+          );
+
+          return (
+            <SwiperSlide key={program.id}>
+              {program.href ? (
+                <Link
+                  href={program.href}
+                  aria-label={`Explore more about ${program.name}`}
+                  className="ProgramsCard text-decoration-none"
+                >
+                  {cardContent}
+                </Link>
+              ) : (
+                <div className="ProgramsCard">{cardContent}</div>
+              )}
+            </SwiperSlide>
+          );
+        })}
       </Swiper>
 
       {showNav && (

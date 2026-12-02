@@ -294,90 +294,52 @@ export const menuData: NavMenu[] = [
           {
             id: 1,
             title: "Research Centres",
-            href: "/",
+            href: "/research-centres",
           },
           {
             id: 2,
             title: "Research Publications and Patents",
-            href: "/",
+            href: "/research-publications-and-patents",
           },
           {
             id: 3,
             title: "Research Seminars and Conferences Organized",
-            href: "/",
+            href: "#",
           },
         ],
       },
     ],
   },
 
-  // {
-  //   id: 5,
-  //   title: "Campus Life",
-  //   hasMegaMenu: true,
-  //   columns: [
-  //     {
-  //       id: 1,
-  //       heading: "Life at SIT",
-  //       links: [
-  //         {
-  //           id: 1,
-  //           title: "Labs and Spaces",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 2,
-  //           title: "Student Clubs",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 3,
-  //           title: "Sports & Recreation",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 4,
-  //           title: "Hostel/Accommodation",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 5,
-  //           title: "Events & Engagement",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 6,
-  //           title: "The SIT Pune Experience",
-  //           href: "/",
-  //         },
-
-  //       ],
-  //     },
-  //     {
-  //       id: 2,
-  //       heading: "The SIT Pune Experience",
-  //       links: [
-  //         {
-  //           id: 1,
-  //           title: "Gender Equality / ISR Activities",
-  //           href: "/",
-  //         },
-  //         {
-  //           id: 2,
-  //           title: "Mentoring",
-  //           href: "/",
-  //         },
-           
-  //       ],
-  //     },
-  //   ],
-  // },
-
   {
     id: 5,
     title: "Campus Life",
-    href: "/campus-life",
+    hasMegaMenu: true,
+    columns: [
+      {
+        id: 1,
+        heading: "Life at SIT",
+        links: [
+          {
+            id: 1,
+            title: "Capmus Life",
+            href: "/campus-life",
+          },
+          {
+            id: 2,
+            title: "Events and Engagement",
+            href: "/campus-life/events-and-engagement",
+          },
+        ],
+      },      
+    ],
   },
+
+  // {
+  //   id: 5,
+  //   title: "Campus Life",
+  //   href: "/campus-life",
+  // },
 
   {
     id: 6,

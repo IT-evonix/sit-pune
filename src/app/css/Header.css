@@ -43,7 +43,7 @@ body.menu-open {
   display: flex;
   align-items: center;
   gap: 2px;
-  padding: 25px 0px 25px 7px;
+  padding: 25px 0px 25px 8px;
   color: #24324a;
   font-size: 13px;
   text-decoration: none;
@@ -470,15 +470,21 @@ ul {
     gap: 3px;
     padding: 25px 0px 25px 10px;
     color: #24324a;
-    font-size: 14px;
+    font-size: 15px;
   }
 }
-
-@media (max-width: 1199.98px) {
+@media (max-width: 1299.98px) {
   .desktop-menu > ul > li > a {
     padding: 10px 3px;
+    font-size: 12.5px;
+  }
+}
+@media (max-width: 1199.98px) {
+  .desktop-menu > ul > li > a {
+    padding: 10px 2px;
     font-size: 11px;
   }
+  
   .program-btn {
     padding: 12px 18px;
   }

@@ -178,7 +178,7 @@
     border-radius: 10px;
   }
   .website-popup-content {
-    padding: 30px 22px 25px;
+    padding: 25px 15px 20px;
   }
   .website-popup-content h2 {
     font-size: 23px;
@@ -191,8 +191,8 @@
     line-height: 1.7;
   }
   .website-popup-close {
-    top: 3px;
-    right: 3px;
+    top: 0px;
+    right: 0px;
     width: 25px;
     height: 25px;
     font-size: 24px;
@@ -204,6 +204,13 @@
   .admission-popup .student_project_table th,
   .admission-popup .student_project_table td {
     padding: 8px;
+    line-height: 1.4;
+  }
+  .website-popup-description p{
+    line-height: 1.4;
+  }
+  .website-popup-content .heading{
+    margin: 0 0 15px;
   }
 }
 

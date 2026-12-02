@@ -44,14 +44,14 @@ const HeroSlider = () => {
             <div className="mt-2 d-flex gap-2 gap-sm-3 justify-content-center justify-content-md-start">
               <Rounded_CTA
                 label="Apply Now"
-                link="/"
+                link="/admission-procedure"
                 bgColor="#fff"
                 textColor="#C4161C"
                 borderColor="transparent"
               />
               <Rounded_CTA
                 label="Explore More"
-                link="/programme"
+                link="/institute-vision-mission"
                 bgColor="transparent"
                 textColor="#fff"
                 borderColor="#fff"

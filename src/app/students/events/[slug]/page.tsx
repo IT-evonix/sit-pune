@@ -23,9 +23,7 @@ export default function EventDetailsPage({ params }: Props) {
   return (
     <div className="innerpages">
       <div className="container py-5">
-        <h1 className="heading innerpageheading mb-4">
-          {event.title}
-        </h1>
+        <h1 className="heading innerpageheading mb-4">{event.title}</h1>
 
         {event.image && (
           <Image
@@ -53,23 +51,20 @@ export default function EventDetailsPage({ params }: Props) {
 
         {(event.gallery?.length ?? 0) > 0 && (
           <section className="eventsimages">
-            <h2 className="heading innerpageheading mb-4">
-              Event Gallery
-            </h2>
+            <h2 className="heading innerpageheading mb-4">Event Gallery</h2>
 
             <div className="row g-4">
               {event.gallery!.map((image, index) => (
-                <div
-                  className="col-lg-4 col-md-6"
-                  key={index}
-                >
-                  <Image
-                    src={image}
-                    alt={`${event.title} ${index + 1}`}
-                    width={500}
-                    height={350}
-                    className="img-fluid rounded-4"
-                  />
+                <div className="col-lg-4 col-sm-6" key={index}>
+                  <div className="eventsgalleryImg">
+                    <Image
+                      src={image}
+                      alt={`${event.title} ${index + 1}`}
+                      width={500}
+                      height={350}
+                      className="img-fluid rounded-4"
+                    />
+                  </div>
                 </div>
               ))}
             </div>
