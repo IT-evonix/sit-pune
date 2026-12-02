@@ -1132,6 +1132,7 @@ body.menu-open {
   font-size: 20px;
   transition-duration: 0.3s;
   border: none;
+  text-decoration: none;
 }
 .gallery-section .campustourBtn:hover {
   background-color: #c4161c;
@@ -1155,6 +1156,7 @@ body.menu-open {
   color: #fff;
   font-size: 18px;
   transition-duration: 0.3s;
+  text-decoration: none;
 }
 .gallery-section .exploregallerybtn span {
   font-family: "Metropolis-Bold";
@@ -3394,10 +3396,19 @@ table {
 .eventsimages {
   margin-top: 60px;
 }
+.eventsgalleryImg{
+  overflow: hidden;
+  border-radius: 15px;   
+}
 .eventsimages img {
   max-height: 200px;
   overflow: hidden;
   object-fit: cover;
+  transition-duration: 0.5s;
+}
+.eventsimages img:hover{
+  transform: scale(1.1);
+  transition-duration: 0.5s;
 }
 .knowmoreevent {
   background: #c4161c;
@@ -5575,10 +5586,12 @@ table {
 .hostel-security-grid{
   gap:15px;
 }
+.bluebg_box{
+  padding: 20px;
+}
 /*--------------- Campus Life Tab End Here ---------------*/
 }
 @media (max-width: 1099.98px) {
-
 /*---------------- Campus Life Tab Start Here --------------*/
 .studentclubs_main .programme-card {
   width: 48%;
@@ -5586,9 +5599,6 @@ table {
 .monitoring_main .programme-list .programme-card {
     width: 48% !important;
 }
-/* .achievementimgbox {
-    width: 31%;
-} */
 /*---------------- Campus Life Tab End Here --------------*/
 /*---------------- Academics Tab End Here --------------*/
 .libraryMainSec .library-contact-detail{
@@ -6177,6 +6187,12 @@ table {
     border-radius: 10px;
   }
   /*--------------- Research tab End Here ---------------*/
+  /*--------------- Events Page Start Here ---------------*/
+  .eventsimages {
+    margin-top: 30px;
+  }
+  /*--------------- Events Page End Here ---------------*/
+  
 /*---------- Inner Page Start Here ----------*/
 }
 @media (max-width: 767.98px) {
@@ -7068,6 +7084,13 @@ table {
   padding: 30px 0px;
 }
 /*--------------- Research tab End Here ---------------*/
+/*--------------- Events Page Start Here ---------------*/
+.eventsimages img{
+  width: 100%;
+  max-height: inherit;
+}
+
+/*--------------- Events Page End Here ---------------*/
 
 }
 

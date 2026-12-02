@@ -30,7 +30,7 @@ export default function CentreOfExcellence() {
             </p>
             <Rounded_CTA
               label="Explore Research"
-              link="/"
+              link="/research-centres"
               bgColor="#fff"
               textColor="#10467F"
               borderColor="transparent"

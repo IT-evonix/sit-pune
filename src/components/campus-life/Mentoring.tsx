@@ -16,7 +16,7 @@ interface ProgrammeItem {
 const programmeData: ProgrammeItem[] = [
   {
     id: 1,
-    title: "Gender Equality Activities",
+    title: "Mentoring Cell",
     pdfUrl: "/pdf/campus-life/mentor/Merged_Mentoring_Policy.pdf",
   },
 ];

@@ -2,12 +2,12 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { Container, Button } from "react-bootstrap";
+// import { Container, Button } from "react-bootstrap";
 import { Fancybox as NativeFancybox } from "@fancyapps/ui";
 import "@fancyapps/ui/dist/fancybox/fancybox.css";
+import Link from "next/link";
 
 export default function GallerySec() {
-
   // Fancybox Logic
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -46,29 +46,29 @@ export default function GallerySec() {
   return (
     <>
       <section className="gallery-section position-relative overflow-hidden">
-
         {/* Overlay */}
         {/* <div className="gallery-overlay"></div> */}
 
         <div className="position-relative z-2 container-fluid">
-
           {/* Heading */}
           <div className="text-center mb-5">
             {/* <div className="heading_small onbg" style={{backgroundColor: "rgba(255, 255, 255, 0.39)", color: "#fff;"}}>Campus Life</div> */}
-            <h2 className="heading text-white fw-bold" style={{fontFamily: "Metropolis-Bold"}}>
-               Campus {" "}
-              <span className="text-warning">Life</span>
+            <h2
+              className="heading text-white fw-bold"
+              style={{ fontFamily: "Metropolis-Bold" }}
+            >
+              Campus <span className="text-warning">Life</span>
             </h2>
 
             <p className="text-white">
-              A vibrant ecosystem of culture, sports, innovation, and lifelong memories.
+              A vibrant ecosystem of culture, sports, innovation, and lifelong
+              memories.
             </p>
           </div>
 
           {/* Gallery */}
           <div ref={containerRef}>
             <div className="galleryinner">
-
               {/* Left Image */}
               <div className="galleryfisrt">
                 <a
@@ -119,18 +119,17 @@ export default function GallerySec() {
                   />
                 </a>
               </div>
-
             </div>
           </div>
 
           {/* Buttons */}
           <div className="d-flex justify-content-center gap-4 mt-5 flex-wrap">
-            <Button className="campustourBtn">
+            <Link href="/campus-life" className="campustourBtn">
               Campus <span>Tour</span>
-            </Button>
-            <Button className="exploregallerybtn">
+            </Link>
+            <Link href="/campus-life" className="exploregallerybtn">
               Explore <span>Gallery</span>
-            </Button>
+            </Link>
           </div>
         </div>
       </section>
