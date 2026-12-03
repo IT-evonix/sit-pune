@@ -38,8 +38,10 @@ const AdmissionProceduremtech = () => {
               <div className="siteee-step-card">
                 <div className="subheading18 redheading">Paid Registration</div>
                 <ul>
-                  <li>M.Tech 2026-27 Registration Link :</li>
-                  <li>M.Tech Geoinformatics 2026-27 Registration Link :</li>
+                  <li>M.Tech 2026-27 Registration Link : <a href="https://siu27.ishinfo.com/MTECH27/Register/Index.aspx" className="redlink" target="_blank">https://siu27.ishinfo.com/MTECH27/Register/Index.aspx</a></li>
+                  <li>M.Tech Geoinformatics 2026-27 Registration Link :
+                    <a href="https://siu27.ishinfo.com/SIUPGFY27/Register/Index.aspx" className="redlink" target="_blank">https://siu27.ishinfo.com/SIUPGFY27/Register/Index.aspx</a>
+                  </li>
                 </ul>
                 <p>
                   A non-refundable fee of Rs.1500/- for online application is
@@ -105,7 +107,7 @@ const AdmissionProceduremtech = () => {
               <div className="siteee-step-card">
                 <div className="subheading18 redheading">Fees Details</div>
                 <p className="redlink">
-                  <Link className="redlink" href="#">
+                  <Link className="redlink" href="fees-structure">
                     Click here
                   </Link>
                 </p>
@@ -137,17 +139,17 @@ const AdmissionProceduremtech = () => {
             <h3 id="mtech-important-links" className="subheading">
               Important Links
             </h3>
-            <div className="siteee-step-card">
+            <div className="siteee-step-card m-0">
               <ul>
                 <li>
-                  <Link className="redlink" href="#" target="_blank">
+                  <Link className="redlink" href="/pdf/admission/m-tech-addmission/Annexure_II_PG_2022.pdf" target="_blank">
                     List of eligibility documents required for admission
                   </Link>
                 </li>
                 <li>
                   <Link
                     className="redlink"
-                    href="/pdf/admission/admission-procedure/Annexure_II_PG_2022.pdf"
+                    href="/pdf/admission/m-tech-addmission/mtech-refund-policy.pdf"
                     target="_blank"
                   >
                     Refund Policy
@@ -161,21 +163,21 @@ const AdmissionProceduremtech = () => {
             <div className="siteee-contact-grid">
               <div>
                 <h4>General inquiries</h4>
-                <Link className="" href="mailto:mtechadmissions@sitpune.edu.in">
+                <a className="" href="mailto:mtechadmissions@sitpune.edu.in">
                   mtechadmissions@sitpune.edu.in
-                </Link>
+                </a>
               </div>
               <div>
                 <h4>Documents uploading related inquiries</h4>
-                <Link className="" href="mailto:mtechadmissions@sitpune.edu.in">
+                <a className="" href="mailto:mtechadmissions@sitpune.edu.in">
                   mtechadmissions@sitpune.edu.in
-                </Link>
+                </a>
               </div>
               <div>
                 <h4>Hostel inquiries</h4>
-                <Link className="" href="mailto:hostelallotment@sitpune.edu.in">
+                <a className="" href="mailto:hostelallotment@sitpune.edu.in">
                   hostelallotment@sitpune.edu.in
-                </Link>
+                </a>
               </div>
             </div>
           </section>

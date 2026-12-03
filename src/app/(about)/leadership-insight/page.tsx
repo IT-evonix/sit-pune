@@ -5,8 +5,18 @@ import Image from "next/image";
 import InnerpageBanner from "@/components/InnerpageBanner";
 import "@/app/css/admission.css";
 
-export default function ChancellorMessagePage() {
-  const [activeLeader, setActiveLeader] = useState("founder");
+export default function ChancellorMessagePage({
+  searchParams,
+}: {
+  searchParams: { leader?: string };
+}) {
+  const [activeLeader, setActiveLeader] = useState(
+    searchParams.leader === "chancellor"
+      ? "chancellor"
+      : searchParams.leader === "vice-chancellor"
+        ? "vice-chancellor"
+        : "founder",
+  );
 
   return (
     <div className="leadership_main">

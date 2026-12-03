@@ -79,13 +79,13 @@ const Footer = () => {
                   </li>
                   <li>
                     <ArrowRight size={18} />
-                    <Link href="/sit-pune-leadership" className="text-reset text-decoration-none">
+                    <Link href="/leadership-insight?leader=chancellor" className="text-reset text-decoration-none">
                       Chancellor&apos;s Message
                     </Link>
                   </li>
                   <li>
                     <ArrowRight size={18} />
-                    <Link href="#" className="text-reset text-decoration-none">
+                    <Link href="/leadership-insight?leader=vice-chancellor" className="text-reset text-decoration-none">
                       Vice Chancellor&apos;s Message
                     </Link>
                   </li>

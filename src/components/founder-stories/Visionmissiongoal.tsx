@@ -20,7 +20,7 @@ const page = () => {
               <div className="row">
                 <div className="col-md-6">
                   <div className="heading innerpageheading">Our Vision</div>
-                  <p>
+                  <p className="m-0">
                     Creating innovative and entrepreneurial mind set ecosystem
                     at SIT
                   </p>
@@ -54,7 +54,7 @@ const page = () => {
                   </ul>
                 </div>
               </div>
-              <div className="col-md-6">
+              <div className="col-md-6 mt-4 mt-md-0">
                 <div className="VisionMissionBox">
                   <div className="heading innerpageheading">Our Goals</div>
                   <ul>

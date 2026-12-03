@@ -44,7 +44,7 @@ const programmeData: ProgrammeItem[] = [
     id: 6,
     title: "Codex SIT",
     pdfUrl:
-      "/pdf/campus-life/student-clubs/CESS.pdf",
+      "/pdf/campus-life/student-clubs/CodeX-SIT.pdf",
   },
   {
     id: 7,

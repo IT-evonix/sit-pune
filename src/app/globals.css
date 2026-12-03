@@ -3981,6 +3981,7 @@ table {
   overflow-wrap: anywhere;
   list-style-type: disc;
 }
+
 .dual-degreeimg {
   position: sticky;
   top: 120px;
@@ -4979,7 +4980,7 @@ table {
 }
 .sitepic_right {
   width: 55%;
-  padding: 0 0 0 50px;
+  padding: 0 0 0 40px;
 }
 .sitepic_lastbox {
   background-color: #f3f8fe;
@@ -5002,7 +5003,7 @@ table {
   padding: 30px;
   margin: 0px 0 30px 0;
 }
-.epicchronicle_box .epicchronicle_boxleft{
+.epicchronicle_box .epicchronicle_boxleft p{
   text-align:justify;
 }
 .epicchronicle_box:nth-child(odd) {
@@ -5023,6 +5024,8 @@ table {
   background-color: #fff;
   padding: 10px;
   border-radius: 20px;
+  position: sticky;
+  top: 110px;
 }
 .credential_achievements_box {
   background-color: #e7f2ff;
@@ -5165,7 +5168,7 @@ table {
 
 /* vision Mission Start Here */
 .epicvisionMission{
-  background-image:url(/images/innerpages/founder-stories/VisionMisionMain.webp);
+  background-image:url(/images/innerpages/founder-stories/VisionMisionMainNew.webp);
   background-size:100%;
   background-repeat:no-repeat;
   background-position: right;
@@ -6111,12 +6114,10 @@ table {
 /*---------------- Admission Tab End Here --------------*/
 /*---------------- Placement Tab End Here --------------*/
 .placement_overview_main{
-  padding:40px 0px 0px 0px;
+  padding:50px 0px 0px 0px;
 }
 .placementmain .coe-section {
-  padding: 40px 0 30px 0;
-}
-.placementmain .coe-section{
+  padding: 20px 0 30px 0;
   background-position: bottom;
 }
 .SITian_gallery {
@@ -6173,7 +6174,7 @@ table {
   /* ------------- Contact Us End Here ------------- */
   /*--------------- Research tab Start Here ---------------*/
   .reaserchMain{
-    padding: 30px 0px; 
+    padding: 50px 0px; 
   }
   .Researchinner {
     padding: 0px 0px;
@@ -6406,7 +6407,10 @@ table {
   .student_project_table th,
   .student_project_table td {
     font-size: 14px;
-    padding: 6px 7px;
+    padding: 6px 9px;
+  }
+  .table-wrapper{
+    border-radius: 15px;
   }
   .student_project_sr {
     width: 55px;
@@ -6541,6 +6545,9 @@ table {
   }
   .student_project_table{
     min-width: 100%;
+  }
+  .siteee-step-card ol{
+    padding: 0 0 0 13px;
   }
 /*----------- Admission Tab End Here-----------*/
   /* Life At Campus Start Here */
@@ -6731,6 +6738,66 @@ table {
 }
 /* ---------------- Contact Us End  ----------------*/
 
+/*-------- Founder Story Tab Start Here --------*/
+.careerimages_sticky{
+  padding-left: 0px;
+}
+.epicchronicle_box{
+  grid-template-columns: 1fr;
+  padding:15px;
+  margin: 0px 0 20px 0;
+}
+.credential_achievements_main .credential_achievements_box:last-child{
+  margin: 0px 0 0px 0;
+}
+.credential_achievements_main{position:inherit;}
+.epicvisionMission{
+  background-image: none;
+  padding:0px;
+}
+.missionGolas .heading{
+  text-align:start;
+}
+.VisionMissionBox{
+  padding: 15px;
+}
+.makersLab_main{
+  padding: 60px 0px 20px;
+}
+.maker_lab_box {
+  padding: 0px 0px 0px 0px;
+}
+.bluebg_box {
+  margin: 20px 0 0 0;
+}
+.profiledesignation{
+  font-size: 14px;
+}
+.profile_details {
+  width: 60%;
+}
+.sitepic_right {
+  width: 100%;
+  padding: 0 0 0 30px;
+}
+.sitepic_inner {
+  flex-wrap: wrap;
+}
+.sitepic_left {
+  width: 100%;
+  position: inherit;
+  margin: 0 0 20px 0px;
+}
+.sitepic_left img {
+  border-radius: 20px;
+}
+.sitepic_lastbox{
+  margin: 20px 0 0 0;
+}
+.sitepic_right {
+  padding: 0 0 0 0px;
+}
+/*-------- Founder Story Tab End Here --------*/
 }
 
 @media (max-width: 575.98px) {

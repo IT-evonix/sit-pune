@@ -123,9 +123,9 @@ const AdmissionProcedureug = () => {
                     </p>
                     <h4>Contact for queries:</h4>
                     Email:{" "}
-                    <Link className="redlink" href="mailto:info@set-test.org">
+                    <a className="redlink" href="mailto:info@set-test.org">
                       info@set-test.org
-                    </Link>{" "}
+                    </a>{" "}
                     | Mobile:
                     <Link className="redlink" href="tel:9071013499">
                       {" "}
@@ -307,12 +307,12 @@ const AdmissionProcedureug = () => {
                       <li>The hostel team will communicate availability.</li>
                       <li>
                         For hostel queries:{" "}
-                        <Link
+                        <a
                           className="redlink"
                           href="mailto:hostelallotment@sitpune.edu.in"
                         >
                           hostelallotment@sitpune.edu.in
-                        </Link>
+                        </a>
                       </li>
                     </ul>
                   </div>
@@ -346,12 +346,12 @@ const AdmissionProcedureug = () => {
                     <ul>
                       <li>
                         Email:{" "}
-                        <Link
+                        <a
                           className="redlink"
                           href="mailto:eligibility@sitpune.edu.in"
                         >
                           eligibility@sitpune.edu.in
-                        </Link>
+                        </a>
                       </li>
                       <li>
                         Eligibility In-Charge: Sr. Coordinator Mr. Nikhil Pujari
@@ -396,24 +396,24 @@ const AdmissionProcedureug = () => {
                   </div>
                   <div>
                     <h4>Hostel inquiries</h4>
-                    <Link
+                    <a
                       className=""
                       href="mailto:hostellotment@sitpune.edu.in"
                     >
                       hostellotment@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                   <div>
                     <h4>Eligibility inquiries</h4>
-                    <Link className="" href="mailto:eligibility@sitpune.edu.in">
+                    <a className="" href="mailto:eligibility@sitpune.edu.in">
                       eligibility@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                   <div>
                     <h4>Fees related inquiries</h4>
-                    <Link className="" href="mailto:fees@sitpune.edu.in">
+                    <a className="" href="mailto:fees@sitpune.edu.in">
                       fees@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                 </div>
               </section>
@@ -574,12 +574,12 @@ const AdmissionProcedureug = () => {
                       </li>
                       <li>
                         Email:{" "}
-                        <Link
+                        <a
                           className="redlink"
                           href="mailto:hostelallotment@sitpune.edu.in"
                         >
                           hostelallotment@sitpune.edu.in
-                        </Link>
+                        </a>
                       </li>
                     </ul>
                   </div>
@@ -612,12 +612,12 @@ const AdmissionProcedureug = () => {
                     <ul>
                       <li>
                         Email:{" "}
-                        <Link
+                        <a
                           className="redlink"
                           href="mailto:eligibility@sitpune.edu.in"
                         >
                           eligibility@sitpune.edu.in
-                        </Link>
+                        </a>
                       </li>
                       <li>
                         Eligibility In-Charge: Sr. Coordinator Mr. Nikhil Pujari
@@ -663,12 +663,12 @@ const AdmissionProcedureug = () => {
                   </div>
                   <div>
                     <h4>Hostel inquiries</h4>
-                    <Link
+                    <a
                       className=""
                       href="mailto:hostelallotment@sitpune.edu.in"
                     >
                       hostelallotment@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                   <div>
                     <h4>Eligibility inquiries</h4>
