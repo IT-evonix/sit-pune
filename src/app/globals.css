@@ -4688,6 +4688,7 @@ table {
   font-size: 13px;
   color: #c4161c;
   margin: 8px 0 0 0;
+  line-height: normal;
 }
 .submite_btn {
   padding: 12px 22px;
@@ -5332,6 +5333,111 @@ table {
   border-radius:20px;
 }
 /*--------------- Research tab End Here ---------------*/
+/*--------------- Departmental Brochure Start Here ---------------*/
+.departmental-brochure-page {
+  padding: 60px 0 60px 0;
+  background-image: url(/images/Departmental-Brochure.webp);
+  background-position: right;
+  background-repeat: initial;
+  background-size: cover;
+}
+.departmental-brochure-main{
+  display:flex;
+  gap:20px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.departmental-brochure-groups {
+  display: grid;
+  gap: 20px;
+  width: 60%;
+}
+.departmental-brochure-student{
+  width: 36%;
+}
+.departmental-brochure-student img{
+  position: sticky;
+  top: 120px;
+}
+.departmental-brochure-card {
+  background-color: #fff;
+  border: 1px solid #dfe6f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 14px rgba(16, 70, 127, 0.06);
+  padding: 16px 22px;
+}
+/* .departmental-brochure-card-title {
+  align-items: center;
+  color: #10254a;
+  display: flex;
+  font-family: "Metropolis-Bold";
+  font-size: 20px;
+  gap: 14px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+} */
+/* .departmental-brochure-card-title::before {
+  background-color: #c4161c;
+  content: "";
+  flex: 0 0 5px;
+  height: 20px;
+} */
+.departmental-brochure-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.departmental-brochure-row {
+  align-items: center;
+  border-bottom: 1px solid #e8edf3;
+  column-gap: 16px;
+  display: grid;
+  grid-template-areas: "file name download";
+  grid-template-columns: 30px minmax(0, 1fr) 132px;
+  min-height: 43px;
+  padding: 8px 0;
+}
+.departmental-brochure-row:last-child {
+  border-bottom: 0;
+}
+.departmental-brochure-name {
+  color: #000;
+  font-size: 16px;
+  grid-area: name;
+  line-height: 1.4;
+  min-width: 0;
+  font-family: 'Metropolis-Regular';
+}
+.departmental-brochure-download {
+  align-items: center;
+  background-color: #c4161c;
+  border-radius: 30px;
+  color: #fff;
+  display: inline-flex;
+  font-family: "Metropolis-Medium";
+  font-size: 14px;
+  gap: 8px;
+  grid-area: download;
+  justify-content: center;
+  min-height: 34px;
+  padding: 6px 12px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  line-height: normal;
+}
+.departmental-brochure-download span{
+  line-height: normal;
+}
+.departmental-brochure-download:hover {
+  background-color: #a90f17;
+  box-shadow: 0 3px 9px rgba(196, 22, 28, 0.2);
+  color: #fff;
+}
+.departmental-brochure-download:focus-visible {
+  outline: 3px solid rgba(196, 22, 28, 0.3);
+  outline-offset: 3px;
+}
+/*--------------- Departmental Brochure End Here ---------------*/
 
 /* Media Queries Start Here */
 @media (min-width: 1599.98px) {
@@ -6145,22 +6251,35 @@ table {
     display: none;
   }
   .adderess_form_section {
-    padding: 60px 0 0 0;
+    padding: 50px 0 0 0;
+  }
+  .mtech_section .innerpageheading {
+    margin: 0px 0px 20px 0px;
+  }
+  .SITMap iframe {
+    margin: 30px 0px 30px 0px;
+    border-radius: 20px;
   }
   .adderess_inquiry_number_box {
     padding: 30px;
   }
   .contact_form_mainbox {
-    padding: 30px;
-    border-radius: 30px;
+    padding: 20px;
+    border-radius: 20px;
   }
+  .adderess_inquiry_number_box{
+    border-radius: 20px;
+  }
+  .btech_enquiry_section .innerpageheading {
+    margin: 0px 0px 20px 0px;
+  } 
   .btech_section {
     padding: 0;
   }
   .btech_section .container,
   .direct_section .container,
   .mtech_section .container {
-    padding: 60px 0;
+    padding: 30px 0;
   }
   .adderess_form_section {
     border: 0;
@@ -6170,6 +6289,12 @@ table {
   }
   .mtech_section .btech_enquiry_background_img_box {
     padding: 100px 0 0 0;
+  }
+  .enquiry_listing_mainbox{
+    gap: 20px;
+  }
+  .enquiry_listing{
+    width: 31%;
   }
   /* ------------- Contact Us End Here ------------- */
   /*--------------- Research tab Start Here ---------------*/
@@ -6730,11 +6855,8 @@ table {
 }
 /*---------------- Placement Tab End Here --------------*/
 /* ---------------- Contact Us Start  ----------------*/
-.enquiry_listing_mainbox{
-  gap:20px;
-}
 .enquiry_listing {
-  width: 31%;
+    width: 47%;
 }
 /* ---------------- Contact Us End  ----------------*/
 
@@ -7140,8 +7262,15 @@ table {
   gap: 10px;
 }
 .enquiry_listing {
-  width: 90%;
+  width: 100%;
 }
+  .btech_section .container,
+  .direct_section .container,
+  .mtech_section .container {
+    padding-right: calc(var(--bs-gutter-x) * .5);
+    padding-left: calc(var(--bs-gutter-x) * .5);
+    
+  }
 /* ------------ Contact Us End Here ------------- */
 /*--------------- Research tab Start Here ---------------*/
 .wastemanagementBox{
@@ -7156,10 +7285,48 @@ table {
   width: 100%;
   max-height: inherit;
 }
-
 /*--------------- Events Page End Here ---------------*/
-
+/*--------------- Departmental Brochure End Here ---------------*/
+.departmental-brochure-page {
+  padding: 32px 0 48px;
 }
+.departmental-brochure-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.departmental-brochure-groups {
+  gap: 14px;
+}
+.departmental-brochure-card {
+  border-radius: 12px;
+  padding: 14px;
+}
+/* .departmental-brochure-card-title {
+  font-size: 18px;
+  gap: 10px;
+  margin-bottom: 8px;
+} */
+.departmental-brochure-row {
+  column-gap: 12px;
+  grid-template-areas:
+    "file name"
+    ". download";
+  grid-template-columns: 40px minmax(0, 1fr);
+  padding: 8px 0;
+  row-gap: 8px;
+}
+.departmental-brochure-name {
+  font-size: 14px;
+}
+.departmental-brochure-download {
+  justify-self: end;
+  min-width: 116px;
+}
+/*--------------- Departmental Brochure End Here ---------------*/
+}
+
+
+
 
 @media (max-width: 479.98px) {
   /* Header Start Here */
