@@ -8,16 +8,16 @@ export default function EventsPage() {
   return (
     <div className="innerpages eventlisting">
       <InnerpageBanner
-        title={`Events`}
+        title={`Events and Engagement`}
         breadcrumbs={[
           // { label: "Programmes", href: "/programmes" },
           { label: "Students" },
 
-          { label: "Events" },
+          { label: "Events and Engagement" },
         ]}
       />
         <div className="container py-5">
-        <h1 className="heading innerpageheading text-center">Events</h1>
+        <h1 className="heading innerpageheading text-center">Events and Engagement</h1>
 
       <div className="row g-4">
         {events.map((event) => {
