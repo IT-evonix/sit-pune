@@ -1,10 +1,10 @@
-import { ArrowUpRight, BookMarked, Globe2 } from "lucide-react";
+import { ArrowUpRight, BookMarked, } from "lucide-react";
 import "@/app/css/library.css";
 
 const resourceLinks = [
   {
     title: "SIU Digital Library Portal",
-    href: "https://elibrary.siu.edu.in/home",
+    href: "https://elibrary.siu.edu.in/user/login",
   },
   {
     title: "National Digital Library of India",

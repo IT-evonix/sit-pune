@@ -46,7 +46,7 @@ const page = () => {
                   therapy plans, and track recovery without requiring
                   simultaneous availability.
                 </p>
-                <p>
+                <p className="mb-0">
                   With innovation at its core, PHYSIOMIZE has earned recognition
                   through more than 10 national and international awards,
                   establishing itself as one of the promising MedTech startups
@@ -103,7 +103,7 @@ const page = () => {
                   stereo vision systems or computationally intensive LiDAR
                   processing.
                 </p>
-                <p>
+                <p className="mb-0">
                   Recognized among the Top 50 teams in the National 5G
                   Innovation Hackathon, the startup also secured a ₹1 lakh
                   innovation grant, demonstrating its potential to contribute to
@@ -149,7 +149,7 @@ const page = () => {
                   manufacturing with innovative advertising applications.
                 </p>
 
-                <p>
+                <p className="mb-0">
                   By leveraging drone technology for commercial visibility and
                   outreach, Jugnu is creating new possibilities in aerial
                   advertising while strengthening India's growing drone
@@ -199,7 +199,7 @@ const page = () => {
                   investment decisions.
                 </p>
 
-                <p>
+                <p className="mb-0">
                   The startup is developing an AI-powered automated trading
                   platform capable of analyzing market trends, executing
                   cryptocurrency trades autonomously, and managing investment
@@ -258,7 +258,7 @@ const page = () => {
                   integrating robotics with artificial intelligence, Oxobot aims
                   to make farming smarter, more efficient, and sustainable.
                 </p>
-                <p>
+                <p className="mb-0">
                   The startup's innovation has been widely appreciated across
                   the ecosystem, securing multiple grants and prestigious
                   recognitions, including funding from MAGIC (MeitY),
@@ -309,7 +309,7 @@ const page = () => {
                   practical approach to agricultural mechanisation addresses one
                   of the major challenges faced by cotton farmers.
                 </p>
-                <p>
+                <p className="mb-0">
                   The innovation received national recognition by winning First
                   Prize and a ₹10 lakh grant at NEST, organized by Titan in
                   collaboration with IIM Calcutta Innovation Park.

@@ -54,7 +54,7 @@ const page = () => {
                 skill enhancement, encouraging students to bridge the gap
                 between classroom learning and real-world applications.
               </p>
-              <div className="subheading mt-5">Leadership</div>
+              <div className="subheading mt-4 mt-sm-5">Leadership</div>
               <div className="aicte_leadership">
                 <div className="row">
                   <div className="col-xl-12 col-lg-12 mb-4">
@@ -101,7 +101,7 @@ const page = () => {
               </div>
 
               <div className="row">
-                <div className="col-md-12 mt-5">
+                <div className="col-md-12 mt-4 mt-sm-5">
                   <p>
                     The{" "}
                     <span

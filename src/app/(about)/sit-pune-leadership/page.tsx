@@ -356,8 +356,7 @@ export default function ChancellorMessagePage() {
                                         target="_blank"
                                         href="https://www.educationworld.in/6-ways-in-which-certification-courses-add-an-edge-to-your-resume/"
                                       >
-                                        Ways in which certification courses add
-                                        an edge to your resume.
+                                        6 ways in which certification courses add an edge to your resume.
                                       </a>
                                     </li>
                                     <li>
@@ -367,7 +366,7 @@ export default function ChancellorMessagePage() {
                                         href="https://www.financialexpress.com/jobs-career/certificate-course-in-ai-and-machine-learning-the-right-way-to-add-value-to-your-resume-1490569/"
                                       >
                                         Certificate course in AI and Machine
-                                        learning – The right way to add value to
+                                        learning The right way to add value to
                                         your resume.
                                       </a>
                                     </li>

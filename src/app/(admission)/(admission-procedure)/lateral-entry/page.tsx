@@ -189,7 +189,7 @@ const AdmissionProcedurepg = () => {
                 aria-labelledby="siteee-important-links"
               >
                 <h3 className="subheading ">Important Links</h3>
-                <div className="siteee-step-card">
+                <div className="siteee-step-card m-0">
                   <ul>
                     <li>
                       Direct Second Year 2026 Fees Structure -{" "}
@@ -215,30 +215,29 @@ const AdmissionProcedurepg = () => {
               </section>
               <section
                 className="siteee-contact"
-                aria-labelledby="siteee-contact-title"
-              >
+                aria-labelledby="siteee-contact-title">
                 <h3 id="siteee-contact-title">Write to Us</h3>
                 <div className="siteee-contact-grid">
                   <div>
                     <h4>General inquiries</h4>
-                    <Link href="mailto:lateraladmissions@sitpune.edu.in">
+                    <a href="mailto:lateraladmissions@sitpune.edu.in">
                       lateraladmissions@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                   <div>
                     <h4>Documents uploading related inquiries</h4>
-                    <Link href="mailto:lateraladmissions@sitpune.edu.in">
+                    <a href="mailto:lateraladmissions@sitpune.edu.in">
                       lateraladmissions@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                   <div>
                     <h4>Hostel inquiries</h4>
-                    <Link
+                    <a
                       className=""
                       href="mailto:studentaffairs@sitpune.edu.in"
                     >
                       studentaffairs@sitpune.edu.in
-                    </Link>
+                    </a>
                   </div>
                 </div>
               </section>
