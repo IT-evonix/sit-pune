@@ -4595,12 +4595,15 @@ table {
 }
 /*---------------- Going Global Tab End Here ----------------*/
 
-/* ========== Rahul Normal CSS start ==========  */
+/*---------------- Contact Us Start Here ----------------*/
 .adderess_form_mainbox {
   display: grid;
-  grid-template-columns: 1fr 0.6fr;
+  grid-template-columns: 1fr 0.5fr;
   align-items: center;
-  gap: 80px;
+  gap: 50px;
+}
+.contact_adderess_mainbox{
+  padding: 40px 0;
 }
 .adderess_content_box {
   display: grid;
@@ -4612,10 +4615,10 @@ table {
   font-family: "Metropolis-Bold";
 }
 .adderess_content_subheading {
-  font-size: 18px;
+  font-size: 16px;
 }
 .adderess_content_para {
-  margin: 15px 0 0 0;
+  margin: 10px 0 0 0;
 }
 .adderess_inquiry_number_heading {
   font-size: 18px;
@@ -4635,42 +4638,106 @@ table {
 }
 .adderess_inquiry_number_box {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 1.5fr;
   align-items: center;
   padding: 20px;
   border-radius: 30px;
   background-color: #f4f4f4;
-  margin: 40px 0 0 0;
+  margin: 20px 0 0 0;
 }
 .adderess_inquiry_number_right {
   background-color: #ffffff;
-  padding: 30px;
-  border-radius: 30px;
+  padding: 20px;
+  border-radius: 20px;
 }
 .adderess_inquiry_number_right_listing {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.4fr 1fr;
   gap: 10px;
+  align-items: center;
 }
 .adderess_inquiry_number_right_listing_left {
-  font-size: 14px;
+  font-size: 13px;
 }
 .adderess_inquiry_number_right_listing_right a {
   text-decoration: none;
-  font-size: 14px;
+  font-size: 13px;
   color: #000000;
   font-family: "Metropolis-SemiBold";
 }
-.adderess_inquiry_number_left {
-  padding: 0 0 0 20px;
+/* AccountsDetailsbox Start Here */
+.AccountsDetailsbox {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 20px 0 0;
+  padding: 20px;
+  border-radius: 20px;
+  background-color: #f4f4f4;
 }
+.AccountsDetailscolumn {
+  padding: 16px;
+  border-radius: 16px;
+  background-color: #ffffff;
+}
+.AccountsDetailsitem {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 5px;
+  margin: 0 0 10px;
+  line-height: normal;
+}
+.AccountsDetailsitem:last-child {
+  margin-bottom: 0;
+}
+.AccountsDetailslabel {
+  font-family: "Metropolis-Semibold";
+  font-size:14px;
+  line-height: normal;
+}
+.AccountsDetailslinks {
+  overflow-wrap: anywhere;
+  line-height: normal;
+}
+.AccountsDetailsitem a {
+  color: #000;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  font-size:14px;
+}
+.AccountsDetailscolumn:first-child .AccountsDetailsitem a {
+  color: #000000;
+}
+.AccountsDetailsicon {
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  margin: 2px 0 0;
+  color: #000000;
+}
+@media (max-width: 767.98px) {
+  .AccountsDetailsbox {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* .adderess_inquiry_number_left {
+  padding: 0 0 0 20px;
+} */
 .contact_form_mainbox {
   background: linear-gradient(
     180deg,
     rgba(226, 240, 255, 1) 0%,
     rgba(255, 185, 188, 1) 100%
   );
-  padding: 80px 40px 60px 40px;
+  padding: 40px 0px 40px 40px;
+  height:100%;
+}
+.contact_form_mainbox_inner{
+  position: sticky;
+  top:130px;
 }
 .contact_background_rightbox {
   width: 100%;
@@ -4953,6 +5020,7 @@ table {
 }
 .maker_lab_box .aicte_leadership {
   background: #fff7f7;
+  height: 100%;
 }
 
 .sitepic_inner {
@@ -5366,22 +5434,6 @@ table {
   box-shadow: 0 3px 14px rgba(16, 70, 127, 0.06);
   padding: 16px 22px;
 }
-/* .departmental-brochure-card-title {
-  align-items: center;
-  color: #10254a;
-  display: flex;
-  font-family: "Metropolis-Bold";
-  font-size: 20px;
-  gap: 14px;
-  line-height: 1.3;
-  margin: 0 0 8px;
-} */
-/* .departmental-brochure-card-title::before {
-  background-color: #c4161c;
-  content: "";
-  flex: 0 0 5px;
-  height: 20px;
-} */
 .departmental-brochure-list {
   list-style: none;
   margin: 0;
@@ -5523,6 +5575,17 @@ table {
     gap: 10px;
   }
   /*------- Programe AIML End Here -------*/
+  /*------- Contact Us Start Here -------*/
+  .AccountsDetailsitem a{
+    font-size: 15px;
+  }
+  .AccountsDetailslabel{
+    font-size: 15px;
+  }
+  .adderess_inquiry_number_right_listing_left{
+    font-size: 15px;
+  }
+  /*------- Contact Us End Here -------*/
 }
 @media (max-width: 1199.98px) {
 /*----------------- Top Strip Start Here -----------------*/
@@ -5641,11 +5704,15 @@ table {
 /*------------- Admission Tab End Here -------------*/
   /* ---------------- Contact US Start Here---------------*/
   .adderess_form_mainbox {
-    gap: 40px;
+    gap: 60px;
     padding: 40px 0;
+    grid-template-columns: 1fr .6fr;
   }
   .contact_form_mainbox {
-    padding: 80px 0px 60px 20px;
+    padding: 40px 0px 40px 20px;
+  }
+  .AccountsDetailsbox{
+    grid-template-columns: repeat(1, minmax(0, 1fr));
   }
   .form_lable {
     font-size: 14px;
@@ -6296,6 +6363,12 @@ table {
   .enquiry_listing{
     width: 31%;
   }
+  .adderess_inquiry_number_box{
+    grid-template-columns: 1fr 1.5fr;
+  }
+  .contact_adderess_mainbox {
+    padding: 0px 0;
+  }
   /* ------------- Contact Us End Here ------------- */
   /*--------------- Research tab Start Here ---------------*/
   .reaserchMain{
@@ -6856,7 +6929,10 @@ table {
 /*---------------- Placement Tab End Here --------------*/
 /* ---------------- Contact Us Start  ----------------*/
 .enquiry_listing {
-    width: 47%;
+  width: 47%;
+}
+.adderess_inquiry_number_box {
+  grid-template-columns: 1fr;
 }
 /* ---------------- Contact Us End  ----------------*/
 
@@ -7256,10 +7332,15 @@ table {
 .adderess_inquiry_number_right {
   padding: 20px;
   border-radius: 20px;
-  text-align: center;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  /* gap: 10px; */
+}
+.adderess_content_para br{
+  display: none;
+}
+.adderess_content_para {
+  font-size: 15px;
 }
 .enquiry_listing {
   width: 100%;

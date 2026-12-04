@@ -5,7 +5,7 @@ import Image from "next/image";
 const brochureGroups = [
   {
     id: "central-information",
-    title: "A. SIT Central Information Brochure",
+    title: "Brochure",
     items: [
       {
         title: "SIT Central Information Brochure",

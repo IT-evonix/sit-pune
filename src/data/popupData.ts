@@ -24,8 +24,7 @@ export const admissionPopupData = {
     {
       program: "Download SIT Pune Brochure",
       linkText: "Click Here",
-      link: "https://www.sitpune.edu.in/departmentalbrochure",
-      target:"_blank",
+      link: "/departmentalbrochure",
     },
     {
       program: "B.Tech First Year Admission via SITEEE",

@@ -45,7 +45,7 @@ export default function EventsPage() {
 
                   {hasDetails && event.slug && (
                     <Link
-                      href={`/students/events/${event.slug}`}
+                      href={`/campus-life/events-and-engagement/${event.slug}`}
                       className="knowmoreevent">
                       View More
                     </Link>
