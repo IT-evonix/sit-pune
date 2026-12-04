@@ -81,7 +81,7 @@ const page = () => {
           </div>
         </div>
 
-        <div className="maker_lab_box">
+        <div className="maker_lab_box ">
           <div className="container">
             <div className="row">
               <div className="col-md-7">

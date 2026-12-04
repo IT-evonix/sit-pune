@@ -36,10 +36,10 @@ const Overview = () => {
           </div>
           <div className="profileImage">
             <Image
-              src="/images/innerpages/programe/mechanical-engineering/anirban_sur.webp"
+              src="/images/innerpages/programe/mechanical-engineering/anirban_sur_New.webp"
               alt="Sumit Kumar"
               width={320}
-              height={380}
+              height={400}
             />
             <div className="profileDescription">
               <div className="profileName">Dr. Anirban Sur </div>

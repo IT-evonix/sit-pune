@@ -5766,6 +5766,11 @@ table {
   padding: 20px;
 }
 /*--------------- Campus Life Tab End Here ---------------*/
+/*--------------- Founder Stories Tab Start Here ---------------*/
+.aicte_leadership{
+  padding: 20px;
+}
+/*--------------- Founder Stories Tab End Here ---------------*/
 }
 @media (max-width: 1099.98px) {
 /*---------------- Campus Life Tab Start Here --------------*/
@@ -6391,7 +6396,19 @@ table {
     margin-top: 30px;
   }
   /*--------------- Events Page End Here ---------------*/
-  
+  .departmental-brochure-name{
+    line-height: 1.2;
+  }
+  .departmental-brochure-student{
+    display: none;
+  }
+  .departmental-brochure-groups {
+    gap: 10px;
+    width: 100%;
+  }
+  .departmental-brochure-file{
+    
+  }
 /*---------- Inner Page Start Here ----------*/
 }
 @media (max-width: 767.98px) {
@@ -7382,28 +7399,50 @@ table {
   border-radius: 12px;
   padding: 14px;
 }
-/* .departmental-brochure-card-title {
-  font-size: 18px;
-  gap: 10px;
-  margin-bottom: 8px;
-} */
 .departmental-brochure-row {
-  column-gap: 12px;
-  grid-template-areas:
-    "file name"
-    ". download";
-  grid-template-columns: 40px minmax(0, 1fr);
+  align-items: center;
+  column-gap: 8px;
+  grid-template-areas: "file name download";
+  grid-template-columns: 24px minmax(0, 1fr) 100px;
   padding: 8px 0;
-  row-gap: 8px;
+  row-gap: 0;
+}
+.departmental-brochure-file {
+  display: grid;
+  grid-area: file;
+  place-items: center;
+}
+.departmental-brochure-file svg {
+  width: 24px;
+  height: 26px;
 }
 .departmental-brochure-name {
   font-size: 14px;
 }
 .departmental-brochure-download {
   justify-self: end;
-  min-width: 116px;
+  min-width: 100px;
+  padding: 6px 8px;
+  gap: 5px;
+  min-height: 30px;
 }
 /*--------------- Departmental Brochure End Here ---------------*/
+/* Founder Stories Start Here */
+.maker_lab_box .profile_photo {
+  min-width: 100%;
+  max-width: 100%;
+}
+.maker_lab_box .profile_card{
+  flex-wrap: wrap;
+}
+.maker_lab_box .profile_details {
+  width: auto;
+  padding: 0px 15px 15px 15px;
+}
+.maker_lab_box .profile_photo img{
+  border-radius: 10px 10px 0px 0px;
+}
+
 }
 
 
