@@ -75,9 +75,9 @@ const page = () => {
           </div>
         </div>
 
-        <div className="maker_lab_box">
+        <div className="maker_lab_box p-0">
           <div className="row">
-            <div className="col-md-7">
+            <div className="col-xl-7">
               <div className="aicte_leadership">
                 <div className="row">
                   <div className="col-md-12">
@@ -110,8 +110,8 @@ const page = () => {
                 </div>
               </div>
             </div>
-            <div className="col-md-5">
-              <div className="bluebg_box">
+            <div className="col-xl-5">
+              <div className="bluebg_box mt-2 mt-xl-0">
                 <p>
                   The Maker Lab also plays a significant role in nurturing
                   future-ready engineers by providing access to advanced tools,
