@@ -226,12 +226,12 @@ export const CEBrochurePDF: PDFItem[] = [
 export const CEMagazinePDF: PDFItem[] = [
   {
     id: 1,
-    title: "Computer Science",
+    title: "Civil Engineering",
     batch: "2025-26",
     pdfUrl:
-      "/pdf/programmes/btech-cs/CSdispatch/Magazine/CSE-Magazine-25-26.pdf",
+      "/pdf/programmes/btech-civil-engineering/CEdispatch/Magazine/Magazine_CIVIL_2025-26.pdf",
     previewImage:
-      "/images/innerpages/programe/computer-science/csdispatch/CSE-Magazine-25-26.webp",
+      "/images/innerpages/programe/civil-engineering/civildispatch/Magazine_CIVIL_2025-26.webp",
   },
 ];
 
@@ -239,11 +239,19 @@ export const CEMagazinePDF: PDFItem[] = [
 export const CESNewsletterPDF: PDFItem[] = [
   {
     id: 1,
-    title: "Computer Science Jan To Jan",
+    title: "Civil Engineering Jan To June",
     batch: "2026",
-    pdfUrl:
-      "/pdf/programmes/btech-cs/CEdispatch/Newsletter/Civil-Brochure.pdf",
-    previewImage:
-      "/images/innerpages/programe/computer-science/csdispatch/CSE-newslatter1.webp",
+    pdfUrl: "/pdf/programmes/btech-civil-engineering/CEdispatch/Newsletter/Newsletter_Jan-June 2026.pdf",
+    previewImage: "/images/innerpages/programe/civil-engineering/civildispatch/Newsletter_Jan-June 2026.webp",
   },
+  {
+    id: 2,
+    title: "Civil Engineering July To Dec",
+    batch: "2025",
+    pdfUrl:
+      "/pdf/programmes/btech-civil-engineering/CEdispatch/Newsletter/Newsletter_july-dec 2025.pdf",
+    previewImage:
+      "/images/innerpages/programe/civil-engineering/civildispatch/Newsletter_july-dec 2025.webp",
+  },
+  
 ];

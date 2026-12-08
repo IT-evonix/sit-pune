@@ -706,10 +706,17 @@ export const facultyentc: FacultyMember[] = [
   {
     id: 2,
     name: "Dr. Bhavna Ambudkar",
-    designation: "-",
+    designation: "Professor",
     photo: "/images/innerpages/programe/entc/faculty/Bhavana-Ambudkar.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["bhavna.ambudkar@sitpune.edu.in"],
+    qualification: "B.E, M.Tech,PhD",
+    links: {
+      linkedin: "https://www.linkedin.com/in/bhavna-ambudkar-2683a919/",
+      googleScholar:
+        "https://scholar.google.com/citations?hl=en&user=s3EygqgAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=24586705000",
+      orcid: "https://orcid.org/0000-0001-9744-836X",
+    },
   },
   {
     id: 3,
@@ -861,7 +868,8 @@ export const facultyentc: FacultyMember[] = [
     id: 13,
     name: "Dr. Shilpa Hudnurkar",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Shilpa-Hudnurkar-entc.webp",
+    photo:
+      "/images/innerpages/programe/entc/faculty/Shilpa-Hudnurkar-entc.webp",
     emails: ["shilpa.hudnurkar@sitpune.edu.in"],
     qualification: "B.E. M.Tech. Ph.D.",
     links: {
@@ -874,7 +882,8 @@ export const facultyentc: FacultyMember[] = [
     id: 14,
     name: "Dr. Shripad V Deshpande",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/Shripad-Deshpande-entc.webp",
+    photo:
+      "/images/innerpages/programe/entc/faculty/Shripad-Deshpande-entc.webp",
     emails: ["shripad.deshpande@sitpune.edu.in"],
     qualification: "B.Sc(Engg). M.Tech. Ph.D.",
     links: {
@@ -886,10 +895,19 @@ export const facultyentc: FacultyMember[] = [
   {
     id: 15,
     name: "Dr. Chandan Choubey",
-    designation: "-",
+    designation:
+      "Assistant Professor, Department of Electronics and Telecommunication",
     photo: "/images/innerpages/programe/entc/faculty/Chandan-Choubey.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["chandan.choubey@sitpune.edu.in"],
+    qualification:
+      "Ph.D. (IIT Dhanbad), M. Tech. with Distinction (IIT Dhanbad), B.Tech, GATE, UGC NET.",
+    links: {
+      googleScholar:
+        "https://scholar.google.com/citations?user=5lh065MAAAAJ&hl=en&authuser=1",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57350519800",
+      orcid: "https://orcid.org/0000-0002-2034-2054",
+      linkedin: "https://www.linkedin.com/in/dr-chandan-choubey-79287874/",
+    },
   },
   {
     id: 16,
@@ -914,6 +932,8 @@ export const facultyentc: FacultyMember[] = [
     emails: ["jayshree.pande@sitpune.edu.in"],
     qualification: "B.E. M.E. Ph.D.",
     links: {
+      linkedin: "https://www.linkedin.com/in/dr-jayshree-pande-a57a4352/",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57221272056",
       googleScholar:
         "https://scholar.google.co.in/citations?user=i0D2axUAAAAJ&hl=en",
       orcid: "https://orcid.org/my-orcid?orcid=0000-0003-2564-4534",
@@ -923,10 +943,17 @@ export const facultyentc: FacultyMember[] = [
   {
     id: 18,
     name: "Dr. Kunal Shejul",
-    designation: "-",
+    designation: "Assistant Professor",
     photo: "/images/innerpages/programe/entc/faculty/Kunal-Shejul.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["kunal.shejul@sitpune.edu.in"],
+    qualification: "PhD, MTech, BTech",
+    links: {
+      googleScholar:
+        "https://scholar.google.com/citations?user=SUwj-VAAAAAJ&hl=en&oi=ao",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57194344364",
+      orcid: "https://orcid.org/0000-0001-8714-5787",
+      linkedin: "http://www.linkedin.com/in/kunalshejul",
+    },
   },
   {
     id: 19,
@@ -1010,16 +1037,23 @@ export const facultyentc: FacultyMember[] = [
     emails: ["amar.choudhary@sitpune.edu.in"],
     qualification: "PhD",
     links: {
+      linkedin: "https://www.linkedin.com/in/dr-amar-choudhary-1755231a6/",
       scopus: "https://www.scopus.com/authid/detail.uri?authorId=57216703204",
     },
   },
   {
     id: 25,
     name: "Dr. Sumit Gupta",
-    designation: "-",
+    designation: "Assistant Professor",
     photo: "/images/innerpages/programe/entc/faculty/Sumit-Gupta.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["sumit.gupta@sitpune.edu.in"],
+    qualification: "B.E., M. Tech. Ph.D.",
+    links: {
+      googleScholar:
+        "https://scholar.google.com/citations?user=VEmWZwkAAAAJ&hl=en&authuser=1",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57207895851",
+      orcid: "https://orcid.org/0000-0003-2292-950X",
+    },
   },
   {
     id: 26,
@@ -1095,10 +1129,15 @@ export const facultyentc: FacultyMember[] = [
   {
     id: 31,
     name: "Dr. Shailesh Kumar",
-    designation: "-",
-    qualification: "-",
-    photo: "/images/innerpages/programe/entc/faculty/men-photo.webp",
-    emails: ["-"],
+    designation: "Assistant Professor",
+    qualification: "PhD",
+    photo: "/images/innerpages/programe/entc/faculty/Shailesh-Kumar.webp",
+    emails: ["Shailesh.kumar@sitpune.edu.in"],
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-shailesh-kumar-phd-119195191/",
+      googleScholar:
+        "https://scholar.google.com/citations?user=fU5ecjEAAAAJ&hl=en&authuser=1",
+    },
   },
   {
     id: 32,
@@ -1108,6 +1147,7 @@ export const facultyentc: FacultyMember[] = [
     photo: "/images/innerpages/programe/entc/faculty/Rahul-Aggarwal.webp",
     emails: ["rahul.aggarwal@sitpune.edu.in"],
     links: {
+      linkedin: "https://www.linkedin.com/in/dr-shailesh-kumar-phd-119195191/",
       orcid: "https://orcid.org/0009-0004-4301-643X",
     },
   },
@@ -1357,10 +1397,16 @@ export const facultyCS: FacultyMember[] = [
     name: "Dr. Sonali Kothari",
     designation: "Professor and HoD",
     photo:
-      "/images/innerpages/programe/computer-science/faculty/sonali-kothari.webp",
+      "/images/innerpages/programe/computer-science/faculty/Sonali-KothariImage.webp",
     emails: ["sonali.kothari@sitpune.edu.in"],
-    qualification:
-      "PhD (Computer Science and Engineering), M.E. (Comp. Engg.), B.E. (Computer Science and Engg.)",
+    qualification: "PhD (Computer Science and Engineering), M.E. (Comp. Engg.), B.E. (Computer Science and Engg.)",
+      links: {
+      linkedin: "https://www.linkedin.com/in/sonali-kothari/",
+      googleScholar:
+        "https://scholar.google.com/citations?user=ft7J7PUAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57210409873",
+      orcid: "https://orcid.org/0000-0002-3797-9932",
+    },
   },
   {
     id: 3,
@@ -1381,11 +1427,18 @@ export const facultyCS: FacultyMember[] = [
   {
     id: 4,
     name: "Dr. Vipin Tiwari",
-    designation: "-",
+    designation: "Associate Professor",
     photo:
       "/images/innerpages/programe/computer-science/faculty/vipin-tiwari.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["vipin.tiwari@sitpune.edu.in"],
+    qualification: "PhD (CSE), M.Tech (CSE), B.E (CSE)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-vipin-tiwari-67a3a29/",
+      googleScholar:
+        "https://scholar.google.co.in/citations?user=OLHjchgAAAAJ&hl=en&oi=ao",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=36344180200",
+      orcid: "https://orcid.org/0000-0002-1082-0331",
+    },
   },
   {
     id: 5,
@@ -1406,11 +1459,18 @@ export const facultyCS: FacultyMember[] = [
   {
     id: 6,
     name: "Dr. Amol Dhumane",
-    designation: "-",
+    designation: "Associate Professor",
     photo:
-      "/images/innerpages/programe/computer-science/faculty/men-photo.webp",
-    emails: ["-"],
-    qualification: "-",
+      "/images/innerpages/programe/computer-science/faculty/Amol-Dhumane.webp",
+    emails: ["amol.dhumane@sitpune.edu.in"],
+    qualification: "Post Doctoral Fellow, PhD (CSE), M.Tech (CSE), B.E (CSE)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-amol-dhumane/?isSelfProfile=true",
+      googleScholar:
+        "https://scholar.google.co.in/citations?user=2PW7kHEAAAAJ&hl=en",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57190257788",
+      orcid: "https://orcid.org/0000-0002-7529-4125",
+    },
   },
   {
     id: 7,
@@ -1531,11 +1591,18 @@ export const facultyCS: FacultyMember[] = [
   {
     id: 14,
     name: "Dr. Sudhanshu Gonge",
-    designation: "-",
+    designation: "Assistant Professor",
     photo:
       "/images/innerpages/programe/computer-science/faculty/sudhanshu-gonge.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["sudhanshu.gonge@sitpune.edu.in"],
+    qualification: "Ph.D (CSE), M.E.(IT), B.E.(IT)",
+    links: {
+      linkedin: " https://www.linkedin.com/in/sudhanshu-gonge-1943995b/",
+      googleScholar:
+        "https://scholar.google.com/citations?user=GCsmAm0AAAAJ&hl=en",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=56096848900",
+      orcid: "https://orcid.org/0000-0002-4092-6874",
+    },
   },
   {
     id: 15,
@@ -1655,20 +1722,36 @@ export const facultyCS: FacultyMember[] = [
   {
     id: 22,
     name: "Dr. Rashmi Dharwadkar",
-    designation: "-",
+    designation: "Assistant Professor",
     photo:
       "/images/innerpages/programe/computer-science/faculty/rashmi-dharwadkar.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["rashmi.dharwadkar@sitpune.edu.in"],
+    qualification: "Ph.D (CSE), M.E.(CSE), B.E.(IT)",
+    links: {
+      linkedin:
+        "http://www.linkedin.com/in/rashmidharwadkar",
+      googleScholar:
+        "https://scholar.google.com/citations?hl=en&user=U3BYIq8AAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=59749676800",
+      orcid: "https://orcid.org/0000-0001-9795-3593",
+    },
   },
   {
     id: 23,
     name: "Dr. Balkrishna Patil",
-    designation: "-",
+    designation: "Assistant Professor",
     photo:
       "/images/innerpages/programe/computer-science/faculty/balkrishna-patil.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["balkrishna.patil@sitpune.edu.in"],
+    qualification: "(PhD-CSE), M.E (CSE), B.E (EEE)",
+    links: {
+      linkedin:
+        "https://www.linkedin.com/in/balkrishnapatileng/?isSelfProfile=true",
+      googleScholar:
+        "https://scholar.google.com/citations?user=wwQH4osAAAAJ&hl=en&authuser=1",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57200207424",
+      orcid: "https://orcid.org/my-orcid?orcid=0009-0000-5136-2157",
+    },
   },
   {
     id: 24,
@@ -1707,11 +1790,18 @@ export const facultyCS: FacultyMember[] = [
   {
     id: 26,
     name: "Prof. Usha Joglekar",
-    designation: "-",
+    designation: "Assistant Professor",
     photo:
       "/images/innerpages/programe/computer-science/faculty/usha-joglekar.webp",
-    emails: ["-"],
-    qualification: "-",
+    emails: ["usha.jogalekar@sitpune.edu.in"],
+    qualification: "M.E.(CSE), B.E.(CS)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/usha-jogalekar-0474081ba",
+      googleScholar:
+        "https://scholar.google.com/citations?hl=en&user=IcMzcLcAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=36600769000",
+      orcid: "https://orcid.org/my-orcid?orcid=0009-0006-4593-8555",
+    },
   },
   {
     id: 27,
@@ -2116,4 +2206,118 @@ export const facultyasfy: FacultyMember[] = [
       orcid: "https://orcid.org/0000-0003-1487-0499",
     },
   },
+];
+
+export const facultyCE: FacultyMember[] = [
+  {
+    id: 1,
+    name: "Dr Sayali Sandbhor",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Sayali-Sandbhor.webp",
+    emails: ["-"],
+    qualification: "-",
+  },
+  {
+    id: 2,
+    name: "Dr. Sanjay Kantrao Kulkarni ",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Sanjay-Kulkarni.webp",
+    emails: ["sanjay.kulkarni@sitpune.edu.in"],
+    qualification: "PhD (Structural Engineering)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-sanjay-kulkarni-a7bb2b205/",
+      googleScholar: "https://scholar.google.com/citations?hl=en&user=qX1JYscAAAAJ&view_op=list_works&sortby=pubdate",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=55504303800",
+      orcid: "https://orcid.org/my-orcid?orcid=0000-0001-6227-5526",
+    },
+  },
+ {
+    id: 3,
+    name: "Rushikesh Kulkarni",
+    designation: "-",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Rushikesh-Kulkarni.webp",
+    emails: ["-"],
+    qualification: "-",
+  },
+  {
+    id: 4,
+    name: "Dr Mugdha Kshirsagar",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/women-photo.webp",
+    emails: ["mugdhak@sitpune.edu.in"],
+    qualification: "PhD",
+    links: {
+      linkedin: "https://www.linkedin.com/in/mugdha-kshirsagar-b411103b/",
+      googleScholar: "https://scholar.google.com/citations?hl=en&user=zFw1AewAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=56006785500",
+      orcid: "https://orcid.org/my-orcid?orcid=0000-0001-5364-2064",
+    },
+  },
+  {
+    id: 5,
+    name: "Dr Humera Khanum",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Humera-Khanum.webp",
+    emails: ["humera.khanum@sitpune.edu.in"],
+    qualification: "PhD (Transportation Engineering)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-humera-khanum-8100a492/",
+      googleScholar: "https://scholar.google.com/citations?user=RNToZegAAAAJ&hl=en",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57219310856",
+      orcid: "https://orcid.org/0000-0003-2689-6370",
+    },
+  },
+  {
+    id: 6,
+    name: "Dr Sagar Suryakant Kolekar",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/men-photo.webp",
+    emails: ["sagar.kolekar@sitpune.edu.in"],
+    qualification: "PhD",
+    links: {
+      linkedin: "sagar.kolekar@sitpune.edu.in",
+      googleScholar: "https://scholar.google.com/citations?hl=en&user=vIPABrYAAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=56708396200",
+      orcid: "https://orcid.org/0000-0002-5006-9722",
+    },
+  },
+
+    {
+    id: 7,
+    name: "Sayali Apte",
+    designation: "-",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Sayali-Apte.webp",
+    emails: ["-"],
+    qualification: "-",
+
+  },
+  {
+    id: 8,
+    name: "Prof. Vinaykumar Shivashankar Jatti",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/men-photo.webp",
+    emails: ["vinay.jatti@sitpune.edu.in"],
+    qualification: "PhD (Structural Engineering)",
+    links: {
+      linkedin: "www.linkedin.com/in/vinay-kumar-s-jatti-11901542",
+      googleScholar: "https://scholar.google.com/citations?hl=en&user=glqTlo0AAAAJ",
+      scopus: "https://www.scopus.com/authid/detail.uri?authorId=57213027936",
+      orcid: "https://orcid.org/0000-0001-6016-0709",
+    },
+  },
+  {
+    id: 9,
+    name: "Dr Amar Jain",
+    designation: "Associate Professor",
+    photo: "/images/innerpages/programe/civil-engineering/faculty/Amar-Jain.webp",
+    emails: ["amar.jainr@sitpune.edu.in"],
+    qualification: "PhD (Environmental Engineering)",
+    links: {
+      linkedin: "https://www.linkedin.com/in/dr-amar-jain-66bb30232/?isSelfProfile=true",
+      googleScholar: "https://scholar.google.com/citations?user=jJmyiAIAAAAJ&hl=en",
+      scopus: "https://www.scopus.com/freelookup/form/author.uri?zone=TopNavBar&origin=NO%20ORIGIN%20DEFINED",
+      orcid: "https://orcid.org/0000-0002-3022-4123",
+    },
+  },
+   
 ];

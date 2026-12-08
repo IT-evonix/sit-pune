@@ -52,7 +52,7 @@ const Overview = () => {
           </div>
           <div className="profileImage">
             <Image
-              src="/images/innerpages/programe/computer-science/sonali_kothari.webp"
+              src="/images/innerpages/programe/computer-science/sonali_kothari_hod.webp"
               alt="Sumit Kumar"
               width={320}
               height={380}

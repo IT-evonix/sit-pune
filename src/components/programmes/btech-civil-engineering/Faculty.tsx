@@ -1,19 +1,18 @@
 
 import React from "react";
 import FacultyCard from "@/components/ui/FacultyCard";
-import { facultyData } from "@/data/FacultyNew";
+import { facultyCE } from "@/data/FacultyNew";
 
 const FacultyPage = () => {
   return (
     <main className="faculty-page">
-      <section className="faculty-section d-none">
+      <section className="faculty-section">
         <div className="faculty-grid">
-            {facultyData.map((faculty) => (
+            {facultyCE.map((faculty) => (
               <FacultyCard key={faculty.id} faculty={faculty} />
             ))}
           </div>
       </section>
-      <p>Coming Soon</p>
     </main>
   );
 };
