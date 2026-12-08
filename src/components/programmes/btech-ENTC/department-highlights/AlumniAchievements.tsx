@@ -2,6 +2,21 @@ import InfrastructureGallery, {  MediaItem, } from "@/components/InfrastructureG
 
 
 const ENTCImages: MediaItem[] = [
+  {
+  id: 15,
+  type: "image",
+  src: "/images/innerpages/programe/entc/alumni-achievments/alumni-achievements-15.webp",
+},
+{
+  id: 16,
+  type: "image",
+  src: "/images/innerpages/programe/entc/alumni-achievments/alumni-achievements-16.webp",
+},
+{
+  id: 17,
+  type: "image",
+  src: "/images/innerpages/programe/entc/alumni-achievments/alumni-achievements-17.webp",
+},
 {
   id: 1,
   type: "image",
@@ -72,11 +87,7 @@ const ENTCImages: MediaItem[] = [
   type: "image",
   src: "/images/innerpages/programe/entc/alumni-achievments/alumni-achievements-14.webp",
 },
-{
-  id: 15,
-  type: "image",
-  src: "/images/innerpages/programe/entc/industry-insight-series/industry-insight-series-10.webp",
-},
+
  
 ];
 

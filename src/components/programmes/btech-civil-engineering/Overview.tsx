@@ -38,7 +38,7 @@ const Overview = () => {
           </div>
           <div className="profileImage">
             <Image
-              src="/images/innerpages/programe/civil-engineering/sayali_sandbhorimg.webp"
+              src="/images/innerpages/programe/civil-engineering/Sayali_SandbhorImage.webp"
               alt="Sayali Sandbhor"
               width={320}
               height={380}
