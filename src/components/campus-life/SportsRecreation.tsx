@@ -169,7 +169,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -181,7 +180,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -193,7 +191,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -205,7 +202,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -217,7 +213,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -229,7 +224,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -241,7 +235,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -253,7 +246,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -265,7 +257,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -277,7 +268,6 @@ const Mentoring = () => {
                         width={1200}
                         height={800}
                         className="img-fluid"
-                        priority
                       />
                     </div>
                   </div>
@@ -302,7 +292,6 @@ const Mentoring = () => {
                   width={600}
                   height={1068}
                   className="img-fluid"
-                  priority
                 />
               </div>
               <div className="achievements_Content">
@@ -329,7 +318,6 @@ const Mentoring = () => {
                     width={600}
                     height={1068}
                     className="img-fluid"
-                    priority
                   />
                 </div>
                 <p>
@@ -347,7 +335,6 @@ const Mentoring = () => {
                     width={600}
                     height={1068}
                     className="img-fluid"
-                    priority
                   />
                 </div>
                 <p>
@@ -365,7 +352,6 @@ const Mentoring = () => {
                     width={600}
                     height={1068}
                     className="img-fluid"
-                    priority
                   />
                 </div>
                 <p>
@@ -382,7 +368,6 @@ const Mentoring = () => {
                     width={600}
                     height={1068}
                     className="img-fluid"
-                    priority
                   />
                 </div>
                 <p>

@@ -103,7 +103,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>
           
@@ -116,7 +115,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>
           
@@ -129,7 +127,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>
           
@@ -142,7 +139,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>
           
@@ -155,7 +151,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>
           
@@ -168,7 +163,6 @@ const CampusLife = () => {
               width={1200}
               height={800}
               className="img-fluid"
-              priority
             />
           </div>          
         </div>

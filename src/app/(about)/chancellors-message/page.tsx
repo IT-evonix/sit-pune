@@ -174,7 +174,6 @@ export default function ChancellorMessagePage() {
                                 width={500}
                                 height={650}
                                 className="img-fluid leader-image"
-                                priority
                               />
                             </div>
                           </div>
@@ -323,7 +322,6 @@ export default function ChancellorMessagePage() {
                                 width={500}
                                 height={650}
                                 className="img-fluid leader-image"
-                                priority
                               />
                             </div>
                           </div>

@@ -29,8 +29,8 @@ const HeroSlider = () => {
           {/* <video className="w-100" autoPlay muted loop playsInline>
             <source src="/videos/SIT-Hero.mp4" type="video/mp4" />
           </video> */}
-          <video className="w-100" autoPlay muted loop playsInline preload="auto" poster="/images/banners/heroBanner.webp">
-          <source src="/videos/SIT-Hero.mp4" type="video/mp4" />
+          <video className="w-100" autoPlay muted loop playsInline preload="auto" poster="/images/banners/heroBannerNew.webp">
+          <source src="/videos/SIT-Hero-New.mp4" type="video/mp4" />
         </video>
           <div className="videobanner_content">
             <h1 className="display-5 text-white">

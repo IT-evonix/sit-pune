@@ -370,7 +370,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Aston University, UK */}
                     </span>
@@ -381,7 +380,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Loughborough University, UK */}
                     </span>
@@ -392,7 +390,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Northeastern University, USA */}
                     </span>
@@ -411,7 +408,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -421,7 +417,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -431,7 +426,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -441,7 +435,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                   </div>
