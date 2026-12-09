@@ -34,7 +34,7 @@ const HeroSlider = () => {
         </video>
           <div className="videobanner_content">
             <h1 className="display-5 text-white">
-              Engineering the Future at{" "}
+              Engineering the Future at{" "}    
               <span className="sitpunetext">SIT Pune</span>
             </h1>
             <p className="mt-2 text-white m-0 d-none d-md-block">
