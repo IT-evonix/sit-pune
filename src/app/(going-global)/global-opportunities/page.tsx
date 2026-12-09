@@ -10,7 +10,7 @@ const page = () => {
   const tabs = [
     {
       id: "student-activites",
-      title: "Student Activites",
+      title: "Student Activities",
       content: <StudentActivites />,
     },
     {

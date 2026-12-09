@@ -645,7 +645,7 @@ export const studentProjectsData: DepartmentProjectData[] = [
           },
           {
             id: 8,
-            title: "FPGA based Implementation of Machine Learning Algorithm with Scalable Accelerating   For Edge AI Applicationss",
+            title: "FPGA based Implementation of Machine Learning Algorithm with Scalable Accelerating   For Edge AI Applications",
           },
           {
             id: 9,

@@ -34,7 +34,6 @@ const WorldMap = () => {
               alt="World Map"
               width={1400}
               height={700}
-              priority
               className="img-fluid world_map_image"
             />
 
@@ -61,15 +60,16 @@ const WorldMap = () => {
                   <div className={`map_tooltip tooltip_${item.direction}`}>
                     <h5>{item.title}</h5>
 
-                    <h6>{item.university}</h6>
+                    <h6>
+                      {item.university} | Total Count: {item.totalCount}
+                    </h6>
 
                     <div className="tooltip_tags">
-                      {item.programme1 && <span>{item.programme1}</span>}
-                      {item.programme2 && <span>{item.programme2}</span>}
-                      {item.programme3 && <span>{item.programme3}</span>}
-                      {item.programme4 && <span>{item.programme4}</span>}
-                      {item.programme5 && <span>{item.programme5}</span>}
-                      {item.programme6 && <span>{item.programme6}</span>}
+                      {item.collaborations.map((collaboration) => (
+                        <span key={collaboration.type}>
+                          {collaboration.type} ({collaboration.count})
+                        </span>
+                      ))}
                     </div>
                   </div>
                 )}
@@ -89,16 +89,16 @@ const WorldMap = () => {
                 <div className="mobile_card">
                   <h5>{item.title}</h5>
 
-                  <h6>{item.university}</h6>
-                  
+                  <h6>
+                    {item.university} | Total Count: {item.totalCount}
+                  </h6>
 
                   <div className="tooltip_tags">
-                    <span>{item.programme1}</span>
-                    <span>{item.programme2}</span>
-                    <span>{item.programme3}</span>
-                    <span>{item.programme4}</span>
-                    <span>{item.programme5}</span>
-                    <span>{item.programme6}</span>
+                    {item.collaborations.map((collaboration) => (
+                      <span key={collaboration.type}>
+                        {collaboration.type} ({collaboration.count})
+                      </span>
+                    ))}
                   </div>
                 </div>
               </div>

@@ -322,7 +322,7 @@ export const menuData: NavMenu[] = [
         links: [
           {
             id: 1,
-            title: "Capmus Life",
+            title: "Campus Life",
             href: "/campus-life",
           },
           {

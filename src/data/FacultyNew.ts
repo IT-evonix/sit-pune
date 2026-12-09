@@ -1101,7 +1101,7 @@ export const facultyentc: FacultyMember[] = [
     id: 29,
     name: "Dr. Vipin Prakash Yadav",
     designation: "Assistant Professor",
-    photo: "/images/innerpages/programe/entc/faculty/vipin-prakash-yadav.webp",
+    photo: "/images/innerpages/programe/entc/faculty/vipin-prakash-yadavnew.webp",
     emails: ["vipin.yadav@sitpune.edu.in"],
     qualification: "PhD",
     links: {

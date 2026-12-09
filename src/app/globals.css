@@ -633,14 +633,6 @@ body.menu-open {
 .academic_programs_section {
   padding: 60px 0px 0px 0px;
 }
-/* .academic_programs_blue {
-  background-color: #10467f;
-  background-image: url("/images/home/bluebg-dotted.svg");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
-  padding: 20px 0px 60px 0px;
-} */
 .academic_programs_blue {
   position: relative;
   overflow: hidden;
@@ -652,7 +644,7 @@ body.menu-open {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("/images/home/bluebg-dotted.svg") center/cover no-repeat;
+  background: url("/images/home/bluebg-dotted.webp") center/cover no-repeat;
   z-index: -1;
   animation: floatBg 8s ease-in-out infinite;
   will-change: transform;

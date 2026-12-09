@@ -306,7 +306,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Macquarie University, Australia */}
                     </span>
@@ -322,7 +321,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Aston University, UK */}
                       </span>
@@ -340,7 +338,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* Ingolstadt University, Germany */}
                       </span>
@@ -351,7 +348,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* IUPUI, USA */}
                       </span>
@@ -362,7 +358,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                       {/* AIT, Thailand */}
                       </span>

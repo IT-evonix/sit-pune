@@ -54,7 +54,7 @@ const StudentActivites = () => {
       <div className="row">
         <div className="col-md-6">
           <div className="div">
-            <div className="heading innerpageheading">Student Activites</div>
+            <div className="heading innerpageheading">Student Activities</div>
             <p>
               At Symbiosis Institute of Technology (SIT), Pune,
               internationalization is built into the academic journey, with

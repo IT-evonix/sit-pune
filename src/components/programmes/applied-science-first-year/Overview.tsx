@@ -112,7 +112,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -122,7 +121,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -132,7 +130,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -142,7 +139,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -152,7 +148,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -162,7 +157,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -172,7 +166,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -182,7 +175,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>
                     <span>
@@ -192,7 +184,6 @@ const Overview = () => {
                         alt="Logo"
                         width={350}
                         height={65}
-                        priority
                       />
                     </span>                    
                   </div>
