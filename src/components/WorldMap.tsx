@@ -61,7 +61,7 @@ const WorldMap = () => {
                     <h5>{item.title}</h5>
 
                     <h6>
-                      {item.university} | Total Count: {item.totalCount}
+                      {item.university} | <span className="totalCount">{item.totalCount}</span>
                     </h6>
 
                     <div className="tooltip_tags">
@@ -90,7 +90,7 @@ const WorldMap = () => {
                   <h5>{item.title}</h5>
 
                   <h6>
-                    {item.university} | Total Count: {item.totalCount}
+                    {item.university} | <span className="totalCount">{item.totalCount}</span>
                   </h6>
 
                   <div className="tooltip_tags">

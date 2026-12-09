@@ -1291,6 +1291,20 @@ body.menu-open {
   color: #c4161c;
   margin-bottom: 8px;
   font-family: "Metropolis-Medium";
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.totalCount{
+  background: #c4161c;
+  color: #fff;
+  border-radius: 20px;
+  width: 24px;
+  height: 24px;
+  display:flex;
+  text-align: center;
+  padding: 4px;
+  font-size:13px;
 }
 .tooltip_location {
   margin-bottom: 10px;
@@ -5645,6 +5659,15 @@ table {
   min-height: inherit;
 }
 /*---------------- Gallery Section End Here ----------------*/
+/*--------- Global Map Start Here ---------*/
+.map_marker::before{
+  width: 7px;
+  height: 7px;
+}
+.location_pin{
+  max-height:15px
+}
+/*--------- Global Map End Here ---------*/
 
 /*--------------- Reserch Start Here ---------------*/
 .coe-card {
@@ -6000,6 +6023,15 @@ table {
     color: rgb(196, 22, 28);
     font-family: Metropolis-Medium;
     font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .mobile_card h6 span{
+    font-size: 13px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
   }
   .mobile_card .tooltip_tags p {
     font-size: 10px;
@@ -7140,8 +7172,8 @@ table {
 }
 .coe-prev,
 .coe-next {
-  width: 40px;
-  height: 25px;
+  width: 36px;
+  height: 22px;
 }
 .swiper-prev-btn {
   width: 40px;
