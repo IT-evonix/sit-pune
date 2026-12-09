@@ -1305,6 +1305,9 @@ body.menu-open {
   text-align: center;
   padding: 4px;
   font-size:13px;
+  justify-content: center;
+  line-height: normal;
+  align-items: center;
 }
 .tooltip_location {
   margin-bottom: 10px;
