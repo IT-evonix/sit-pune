@@ -1,5 +1,4 @@
-// import Image from "next/image";
-// import HeroSection from "@/components/sections/HeroSection";
+
 import HeroSlider from "@/components/sections/HeroSlider";
 import LatestUpdate from "@/components/sections/LatestUpdate";
 import AboutUs from "@/components/sections/AboutUs";

@@ -29,12 +29,12 @@ const HeroSlider = () => {
           {/* <video className="w-100" autoPlay muted loop playsInline>
             <source src="/videos/SIT-Hero.mp4" type="video/mp4" />
           </video> */}
-          <video className="w-100" autoPlay muted loop playsInline preload="auto" poster="/images/banners/heroBannerNew.webp">
-          <source src="/videos/SIT-Hero-New.mp4" type="video/mp4" />
+          <video className="w-100" autoPlay muted loop playsInline preload="auto" poster="/images/banners/heroBanner.webp">
+          <source src="/videos/Sit_banner_video.mp4" type="video/mp4" />
         </video>
           <div className="videobanner_content">
             <h1 className="display-5 text-white">
-              Engineering the Future at{" "}    
+              Engineering the Future at{" "}
               <span className="sitpunetext">SIT Pune</span>
             </h1>
             <p className="mt-2 text-white m-0 d-none d-md-block">

@@ -93,9 +93,8 @@ const TabbingSidebar = ({
   }, []);
 
   const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
+    window.requestAnimationFrame(() => {
+      window.scrollTo(0, 0);
     });
   };
 
