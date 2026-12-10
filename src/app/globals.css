@@ -6031,10 +6031,12 @@ table {
     gap: 10px;
   }
   .mobile_card h6 span{
-    font-size: 13px;
+    font-size: 11px;
     justify-content: center;
     align-items: center;
     display: flex;
+    width: 20px;
+    height: 20px;
   }
   .mobile_card .tooltip_tags p {
     font-size: 10px;
