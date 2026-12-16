@@ -188,7 +188,7 @@ const Footer = () => {
                   </li>
                   <li>
                     <ArrowRight size={18} />
-                    <Link href="/pdf/placement/Placement-Record-Graphs.pdf" className="text-reset text-decoration-none">
+                    <Link href="/pdf/placement/Placement-Record-Graphs-new.pdf" className="text-reset text-decoration-none">
                       Training & Placement Cell
                     </Link>
                   </li>
