@@ -428,7 +428,7 @@ export const menuData: NavMenu[] = [
           {
             id: 4,
             title: "Placement Records",
-            href: "/pdf/placement/Placement-Record-Graphs.pdf",
+            href: "/pdf/placement/Placement-Record-Graphs-new.pdf",
             target: "_blank",
           },
           {
