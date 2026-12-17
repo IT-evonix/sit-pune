@@ -168,7 +168,7 @@ export function ProgramSlider({ data }: { data: Program[] }) {
 
   useEffect(() => {
     const handleResize = () => {
-      setIsMobile(window.innerWidth < 992);
+      setIsMobile(window.innerWidth < 1024);
     };
 
     handleResize();

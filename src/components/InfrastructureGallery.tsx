@@ -10,6 +10,12 @@ export type MediaItem = {
   type: "image" | "video" | "youtube";
   src: string;
   name?: string;
+  poster?: string;
+};
+
+export type VideoMediaWithPoster = MediaItem & {
+  type: "video";
+  poster: string;
 };
 type Props = {
   title: string;
@@ -97,6 +103,7 @@ export default function InfrastructureGallery({
                   <video
                     className="infrastructure_img"
                     muted
+                    poster={item.poster}
                   >
                     <source
                       src={item.src}
