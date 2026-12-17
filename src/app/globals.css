@@ -3111,6 +3111,7 @@ table {
 .faculty-card-wrapper {
   width: 100%;
   height: 300px;
+  -webkit-perspective: 1400px;
   perspective: 1400px;
   cursor: pointer;
 }
@@ -3118,10 +3119,13 @@ table {
   position: relative;
   width: 100%;
   height: 100%;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
+  -webkit-transition: -webkit-transform 0.75s cubic-bezier(0.4, 0.2, 0.2, 1);
   transition: transform 0.75s cubic-bezier(0.4, 0.2, 0.2, 1);
 }
 .faculty-card-wrapper:hover .faculty-card-inner {
+  -webkit-transform: rotateY(180deg);
   transform: rotateY(180deg);
 }
 .faculty-card-action {
@@ -3137,7 +3141,10 @@ table {
   border-radius: 28px;
 }
 .faculty-card-front {
-  position: relative;
+  position: absolute;
+  inset: 0;
+  -webkit-transform: rotateY(0deg);
+  transform: rotateY(0deg);
   background: transparent;
   overflow: visible;
 }
@@ -3164,7 +3171,10 @@ table {
   position: absolute;
   top: -40px;
   left: 50%;
+  -webkit-transform: translateX(-50%);
   transform: translateX(-50%);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
   width: 120px;
   height: 120px;
   padding: 3px;
@@ -3239,6 +3249,7 @@ table {
   object-fit: contain;
 }
 .faculty-card-back {
+  -webkit-transform: rotateY(180deg);
   transform: rotateY(180deg);
   overflow: hidden;
   display: flex;
@@ -6233,9 +6244,11 @@ table {
     width: 100%;
   }
   .faculty-card-wrapper:hover .faculty-card-inner {
+    -webkit-transform: none;
     transform: none;
   }
   .faculty-card-wrapper.is-flipped .faculty-card-inner {
+    -webkit-transform: rotateY(180deg);
     transform: rotateY(180deg);
   }
   .faculty-card-action {
@@ -6435,9 +6448,7 @@ table {
     gap: 10px;
     width: 100%;
   }
-  .departmental-brochure-file{
-    
-  }
+
 /*---------- Inner Page Start Here ----------*/
 }
 @media (max-width: 767.98px) {
@@ -6452,7 +6463,7 @@ table {
     bottom: 0;
     right: 0;
     text-align: center;
-    padding: 15px 30px 30px 30px;
+    padding: 15px 30px 40px 30px;
   }
   .herolist {
     display: none;
