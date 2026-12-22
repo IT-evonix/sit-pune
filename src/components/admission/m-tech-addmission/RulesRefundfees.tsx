@@ -11,7 +11,7 @@ const RulesRefundfees = () => {
           1. What is Procedure for M.Tech. Admission Cancellation for 2026?
         </div>
         <p>
-          Login with your SETID and Password . Fill the required admission information and then apply for cancellation.
+          Login with your M.Tech ID and Password . Fill the required admission information and then apply for cancellation.
         </p>
         <div className="subheading18">
           For M. Tech Admission Cancellation following is the link

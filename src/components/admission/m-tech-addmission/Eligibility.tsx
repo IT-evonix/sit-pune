@@ -69,7 +69,7 @@ const Eligibility = () => {
                 </td>
               </tr>
 
-              <tr>
+              {/* <tr>
                 <td className="align-middle">
                   {" "}
                   <strong>M.Tech (Engineering Design)</strong>{" "}
@@ -93,7 +93,7 @@ const Eligibility = () => {
                     offered based on the merit of the entrance examination.{" "}
                   </p>
                 </td>
-              </tr>
+              </tr> */}
 
               <tr>
                 <td className="align-middle">

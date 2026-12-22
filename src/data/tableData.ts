@@ -3191,11 +3191,11 @@ export const AdmissionprocessScheDate = [
 export const AllotedSeatsBranch = [
   {
     key: "schedule",
-    title: "Branch",
+    title: "Programme Name for Lateral Entry",
   },
   {
     key: "date",
-    title: "Proposed Intake AY 2025-26",
+    title: "Intake 2027-28",
   },
 ];
 export const AllotedSeatsBranchData = [
@@ -3213,16 +3213,25 @@ export const AllotedSeatsBranchData = [
   },
   {
     schedule: "Electronics and Telecommunication Engineering",
-    date: "12",
+    date: "18",
   },
   {
     schedule: "Mechanical Engineering",
     date: "6",
   },
   {
-    schedule: "Robotics and Automation",
-    date: "12",
+    schedule: "Robotics and Artificial Intelligence",
+    date: "6",
   },
+  {
+    schedule: "Robotics and Automation",
+    date: "6",
+  },
+  // {
+  //   schedule: "Total",
+  //   date: "78",
+  //   rowClass: "tableshighlight",
+  // },
 ];
 
 export const LateralEntryFAQBranchColumns = [
@@ -3250,89 +3259,89 @@ export const IMPSchedule = [
 ];
 export const IMPScheduleDate = [
   {
-    schedule: "Registration Commences on",
-    date: "November 04, 2025 (Tuesday)",
+    schedule: "Registration commences on",
+    date: "3rd Nov 2026",
   },
   {
-    schedule: "Last Date of Online Registration",
-    date: "August 10, 2026 (Monday)",
+    schedule: "Last date of Online registration",
+    date: "	15th Sep 2027",
   },
   {
-    schedule: "Last Date of Online Document Uploading for 1st Merit List",
-    date: "March 14, 2026 (Saturday)",
-  },
-  {
-    schedule: "Declaration of Diploma/B.Sc./Voc.- 1st Merit List",
-    date: "March 16, 2026 (Monday)",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 2nd Merit List",
-    date: "April 4, 2026 (Saturday)",
-  },
-  {
-    schedule: "Declaration of 2nd Merit List for Diploma/B.Sc./Voc.",
-    date: "April 6, 2026 (Monday)",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 3rd Merit List",
-    date: "25th April 2026",
-  },
-  {
-    schedule: "Declaration of 3rd Merit List for Diploma/B.Sc./Voc.",
-    date: "27th April 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 4th Merit List",
-    date: "16th May 2026",
-  },
-  {
-    schedule: "Declaration of 4th Merit List for Diploma/B.Sc./Voc.",
-    date: "18th May 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 5th Merit List",
-    date: "8th June 2026",
-  },
-  {
-    schedule: "Declaration of 5th Merit List for Diploma/B.Sc./Voc.",
-    date: "11th June 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 6th Merit List",
-    date: "24th June 2026",
-  },
-  {
-    schedule: "Declaration of 6th Merit List for Diploma/B.Sc./Voc.",
-    date: "26th June 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 7th Merit List",
-    date: "6th July 2026",
-  },
-  {
-    schedule: "Declaration of 7th Merit List for Diploma/B.Sc./Voc.",
-    date: "7th July 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 8th Merit List",
-    date: "16th July 2026",
-  },
-  {
-    schedule: "Declaration of 8th Merit List for Diploma/B.Sc./Voc.",
-    date: "17th July 2026",
-  },
-  {
-    schedule: "Last Date of Online Document Uploading for 9th Merit List",
-    date: "29th July 2026",
-  },
-  {
-    schedule: "Declaration of 9th Merit List for Diploma/B.Sc./Voc.",
-    date: "30th July 2026",
+    schedule: "Declaration of First Merit List for Diploma/B.Sc./Voc.",
+    date: "	16th March 2027",
   },
   {
     schedule: "Programme Commencement",
-    date: "August 3, 2026 (Monday)",
+    date: "2nd August 2027",
   },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 2nd Merit List",
+  //   date: "April 4, 2026 (Saturday)",
+  // },
+  // {
+  //   schedule: "Declaration of 2nd Merit List for Diploma/B.Sc./Voc.",
+  //   date: "April 6, 2026 (Monday)",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 3rd Merit List",
+  //   date: "25th April 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 3rd Merit List for Diploma/B.Sc./Voc.",
+  //   date: "27th April 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 4th Merit List",
+  //   date: "16th May 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 4th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "18th May 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 5th Merit List",
+  //   date: "8th June 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 5th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "11th June 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 6th Merit List",
+  //   date: "24th June 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 6th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "26th June 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 7th Merit List",
+  //   date: "6th July 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 7th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "7th July 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 8th Merit List",
+  //   date: "16th July 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 8th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "17th July 2026",
+  // },
+  // {
+  //   schedule: "Last Date of Online Document Uploading for 9th Merit List",
+  //   date: "29th July 2026",
+  // },
+  // {
+  //   schedule: "Declaration of 9th Merit List for Diploma/B.Sc./Voc.",
+  //   date: "30th July 2026",
+  // },
+  // {
+  //   schedule: "Programme Commencement",
+  //   date: "August 3, 2026 (Monday)",
+  // },
 ];
 // --------Lateral Entry Page End Here ---------------------------------------
 
@@ -3345,7 +3354,7 @@ export const MtechadmissionProgrammeProfile = [
   },
   {
     key: "SanctionedIntake",
-    title: "Sanctioned Intake",
+    title: "Intake 2027-28",
   },
   {
     key: "ProgrammeDuration",
@@ -3354,29 +3363,30 @@ export const MtechadmissionProgrammeProfile = [
 ];
 export const MtechadmissionProgrammeProfileData = [
   {
-    schedule: "M.Tech Artificial Intelligence and Machine Learning",
+    schedule: "M.Tech in Artificial Intelligence and Machine Learning",
     SanctionedIntake: "30",
     ProgrammeDuration: "2 years",
   },
   {
-    schedule: "M. Tech Robotics and Artificial Intelligence",
+    schedule: "M.Tech in Robotics and Artificial Intelligence",
     SanctionedIntake: "18",
     ProgrammeDuration: "2 years",
   },
   {
-    schedule: "Master of Technology (Engineering Design)",
+    schedule: "M.Tech in Automotive Technology",
     SanctionedIntake: "30",
-    ProgrammeDuration: "2 years for full time, 3 years for part-time",
+    ProgrammeDuration: "2 years ",
   },
   {
-    schedule: "M.Tech. Automotive Technology",
-    SanctionedIntake: "30",
-    ProgrammeDuration: "2 years",
-  },
-  {
-    schedule: "M.Tech.(Geoinformatics)",
+    schedule: "M.Tech in Geoinformatics",
     SanctionedIntake: "18",
     ProgrammeDuration: "2 years",
+  },
+  {
+    schedule: "Total",
+    SanctionedIntake: "84",
+    // ProgrammeDuration: "2 years",
+    rowClass: "tableshighlight",
   },
 ];
 // -------- M.Tech Admission Programmes Page End Here ---------------------------------------
@@ -3425,32 +3435,44 @@ export const MtechIMPSchedule = [
 export const MtechIMPScheduleDate = [
   {
     schedule: "Programme Registration Begins",
-    SanctionedIntake: "4th November 2025",
+    SanctionedIntake: "3rd Nov 2026",
   },
   {
-    schedule: "Last date of Online registration based on vacancy",
-    SanctionedIntake: "14th August 2026",
+    schedule: "Last date of Online registration",
+    SanctionedIntake: "15th Sep 2027",
   },
   {
-    schedule: "Announcement of First Merit list of GATE Candidates",
-    SanctionedIntake: "23rd March 2026",
+    schedule: "Last Date of payment of Registration fees",
+    SanctionedIntake: "15th Sep 2027",
   },
   {
-    schedule:
-      "Last date for payment of fees for GATE candidates in the first merit list",
-    SanctionedIntake: "28th March 2026",
+    schedule: "Announcement of First Merit list of Gate Candidate",
+    SanctionedIntake: "22nd March 2027",
   },
   {
-    schedule: "Entrance Test of Non-GATE Candidates for first merit list",
-    SanctionedIntake: "24th March 2026 Onwards",
+    schedule: "Last date for payment of fees for Gate candidates in the first merit list",
+    SanctionedIntake: "27th March 2027",
   },
   {
-    schedule: "Announcement of First Merit list of Non-GATE Candidates",
-    SanctionedIntake: "25th March 2026 Onwards",
+    schedule: "Entrance Test for Non-Gate Candidates",
+    SanctionedIntake: "29th March 2027",
+  },
+  {
+    schedule: "Test Result of Non-Gate Candidates",
+    SanctionedIntake: "29th March 2027",
+  },
+
+  {
+    schedule: "Announcement of First Merit list Non-Gate Candidate",
+    SanctionedIntake: "1st April 2027",
+  },
+  {
+    schedule: "Last date for payment of fees for Non-Gate candidates in the first merit list",
+    SanctionedIntake: "6th April 2027",
   },
   {
     schedule: "Programme Commencement",
-    SanctionedIntake: "3rd August 2026",
+    SanctionedIntake: "26th July 2027",
   },
 ];
 

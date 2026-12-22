@@ -8,11 +8,11 @@ const RulesRefundfees = () => {
       </div>
       <div className="siteee-step-card">
         <div className="subheading18 redheading">
-          1. What is Procedure for First Year B.Tech. Admission Cancellation for
+          1. What is Procedure for Direct Second Year Admission Cancellation for
           2026?
         </div>
         <p>
-          Login with your SETID and Password . Fill the required admission
+          Login with your DSYID and Password . Fill the required admission
           information and then apply for cancellation.
         </p>
         <div className="subheading18">

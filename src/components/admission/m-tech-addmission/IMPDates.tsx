@@ -1,8 +1,8 @@
 import React from "react";
 import Table from "@/components/ui/Table";
 import {
-  MtechGeoinformaticsIMPSchedule,
-  MtechGeoinformaticsIMPScheduleDate,
+  // MtechGeoinformaticsIMPSchedule,
+  // MtechGeoinformaticsIMPScheduleDate,
   MtechIMPSchedule,
   MtechIMPScheduleDate,
 } from "@/data/tableData";
@@ -17,7 +17,7 @@ const IMPDates = () => {
           tableClassName="student_project_table"
         />
       </div>
-      <div className="mt-4 mt-md-5">
+      {/* <div className="mt-4 mt-md-5">
         <div className="subheading18 mb-2">
           M.Tech Geoinformatics
         </div>
@@ -27,7 +27,7 @@ const IMPDates = () => {
           wrapperClassName="table-responsive"
           tableClassName="student_project_table"
         />
-      </div>
+      </div> */}
     </div>
   );
 };

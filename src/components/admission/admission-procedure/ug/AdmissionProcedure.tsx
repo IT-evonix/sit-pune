@@ -430,11 +430,11 @@ const AdmissionProcedureug = () => {
                       link:{" "}
                       <Link
                         className="redlink"
-                        href="https://ezapp26.ishinfo.com/SIT2026/register/"
+                        href="https://ezapp27.ishinfo.com/SIT2027/register/"
                         target="_blank"
                         rel="noreferrer"
                       >
-                        https://ezapp26.isihinfo.com/SIT2026/register/
+                        https://ezapp27.ishinfo.com/SIT2027/register/
                       </Link>
                     </li>
                     <li>Registration fee: ₹1,500</li>
