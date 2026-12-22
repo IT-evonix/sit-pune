@@ -167,7 +167,7 @@ export const menuData: NavMenu[] = [
         links: [
           {
             id: 1,
-            title: "Dual Degree Programmes",
+            title: "Dual Degree Programs",
             href: "/dual-degree-programs",
           },
           // {
@@ -242,7 +242,7 @@ export const menuData: NavMenu[] = [
           },
           {
             id: 6,
-            title: "International Admissions",
+            title: "Dual Degree Programs",
             href: "/dual-degree-programs",
           },
 

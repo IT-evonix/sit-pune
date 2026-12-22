@@ -8,15 +8,15 @@ const AdmissionCancellation = () => {
       </div>
       <div className="siteee-step-card">
         <div className="subheading18 redheading">
-          1. What is Procedure for First Year B.Tech. Admission Cancellation for
-          2026?
+          1. What is Procedure for M.Tech First Year Admission Cancellation for
+          2027?
         </div>
         <p>
-          Login with your SETID and Password . Fill the required admission
+          Login with your M.Tech ID and Password . Fill the required admission
           information and then apply for cancellation.
         </p>
         <div className="subheading18">
-          For B. Tech Admission Cancellation following is the link
+          For M. Tech Admission Cancellation following is the link
         </div>
         <a
           className="redlink"

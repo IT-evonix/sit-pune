@@ -101,6 +101,14 @@ const AdmissionProcedurepg = () => {
                     </div>
                     <p>
                       Direct Second Year Registration Link-
+                      <a 
+                      className="redlink"
+                      href="https://ezapp27.ishinfo.com/SITSYDA27/Register/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      https://ezapp27.ishinfo.com/SITSYDA27/Register/
+                    </a>
                       <br />A non-refundable fee of Rs.1500/- for online
                       application is payable by every candidate at the time of
                       registration for the SIT

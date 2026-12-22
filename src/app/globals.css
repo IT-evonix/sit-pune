@@ -3388,6 +3388,56 @@ table {
   display: flex;
   gap: 20px;
 }
+/* .admission-tabs .nav-tabs,
+.customTabs__nav {
+  scrollbar-width: thin;
+  scrollbar-color: #b5cce8 transparent;
+  -ms-overflow-style: auto;
+}
+.admission-tabs .nav-tabs::-webkit-scrollbar,
+.customTabs__nav::-webkit-scrollbar {
+  display: block;
+  height: 7px;
+  -webkit-appearance: none;
+}
+.admission-tabs .nav-tabs::-webkit-scrollbar-track,
+.customTabs__nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admission-tabs .nav-tabs::-webkit-scrollbar-thumb,
+.customTabs__nav::-webkit-scrollbar-thumb {
+  background: #b5cce8;
+  border-radius: 50px;
+} */
+
+.admission-tabs .nav-tabs,
+.customTabs__nav {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: #b5cce8 transparent;
+  -ms-overflow-style: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.admission-tabs .nav-tabs::-webkit-scrollbar,
+.customTabs__nav::-webkit-scrollbar {
+  display: block;
+  height: 7px;
+  -webkit-appearance: none;
+}
+
+.admission-tabs .nav-tabs::-webkit-scrollbar-track,
+.customTabs__nav::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.admission-tabs .nav-tabs::-webkit-scrollbar-thumb,
+.customTabs__nav::-webkit-scrollbar-thumb {
+  background: #b5cce8;
+  border-radius: 50px;
+}
+
 .customTabs__button {
   padding: 8px 24px;
   font-size: 15px;
