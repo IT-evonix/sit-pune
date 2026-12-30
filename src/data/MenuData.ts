@@ -414,7 +414,7 @@ export const menuData: NavMenu[] = [
             title: "Placement Brochure",
             href: "/pdf/placement/Placement-brochure-final-dec-2026.pdf",
             target: "_blank",
-          },
+          },    
           {
             id: 2,
             title: "Placement Overview",
