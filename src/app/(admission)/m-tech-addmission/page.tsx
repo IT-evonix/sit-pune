@@ -20,7 +20,7 @@ const Page = () => {
     },
     {
       id: "M-tech-Admission",
-      title: " M.Tech Admission",
+      title: " M.Tech Admission Process",
       href: "/m-tech",
     },
     {

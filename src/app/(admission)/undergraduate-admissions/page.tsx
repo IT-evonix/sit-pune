@@ -21,7 +21,7 @@ const Page = () => {
     },
     {
       id: "B-tech-Admission",
-      title: " B.Tech Admission",
+      title: " B.Tech Admission Process",
       href: "/b-tech",
     },
      {

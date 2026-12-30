@@ -15,7 +15,7 @@ const Page = () => {
     },
     {
       id: "direct-second-year-admission",
-      title: " Direct Second Year Admission",
+      title: " Direct Second Year Admission Process",
       href: "/lateral-entry",
     },
     {
