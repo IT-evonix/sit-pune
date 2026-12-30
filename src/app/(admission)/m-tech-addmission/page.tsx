@@ -19,9 +19,19 @@ const Page = () => {
       content: <Eligibility />,
     },
     {
+      id: "M-tech-Admission",
+      title: " M.Tech Admission",
+      href: "/m-tech",
+    },
+    {
       id: "important-dates",
       title: " Important Dates",
       content: <IMPDates />,
+    },
+    {
+      id: "M-tech-fee",
+      title: "M.Tech Fee Structure",
+      href: "/fees-structure",
     },
     {
       id: "admission-cancellation",

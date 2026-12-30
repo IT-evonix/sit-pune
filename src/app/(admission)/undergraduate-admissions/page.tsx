@@ -1,115 +1,77 @@
-"use client";
-
+import Eligibility from "@/components/admission/first-year-admission/Eligibility";
+import FAQ from "@/components/admission/first-year-admission/FAQ";
+import IMPDates from "@/components/admission/first-year-admission/IMPDates";
+import ProgramOverview from "@/components/admission/first-year-admission/ProgramOverview";
+import RulesRefundfees from "@/components/admission/first-year-admission/RulesRefundfees";
+import RegistrationLink from "@/components/admission/first-year-admission/RegistrationLink";
 import InnerpageBanner from "@/components/InnerpageBanner";
-import React from "react";
-import { Row, Col } from "react-bootstrap";
-import { ChevronRight, Link } from "lucide-react";
-import { useRouter } from "next/navigation";
+import TabbingSidebar from "@/components/TabbingSidebar";
 
-interface AdmissionItem {
-  id: number;
-  title: string;
-  pageUrl: string;
-}
-
-const admissionData: AdmissionItem[] = [
-  {
-    id: 1,
-    title: "Artificial Intelligence and Machine Learning",
-    pageUrl: "/programmes/btech/artificial-intelligence-machine-learning",
-  },
-  {
-    id: 2,
-    title: "Civil Engineering",
-    pageUrl: "/programmes/btech/btech-civil-engineering",
-  },
-  {
-    id: 3,
-    title: "Computer Science and Engineering",
-    pageUrl: "/programmes/btech/btech-computer-science-engineering",
-  },
-  {
-    id: 4,
-    title: "Electronics and Telecommunication Engineering",
-    pageUrl: "/programmes/btech/btech-electronic-telecommunications",
-  },
-  {
-    id: 5,
-    title: "Mechanical Engineering",
-    pageUrl: "/programmes/btech/btech-mechanical-engineering",
-  },
-  {
-    id: 6,
-    title: "Robotics and Automation",
-    pageUrl: "/programmes/btech/btech-robotics-automation",
-  },
-  {
-    id: 7,
-    title: "Robotics and Artificial Intelligence",
-    pageUrl: "/programmes/btech/btech-robotics-artificial-intelligence",
-  },
-];
-
-const UndergraduateAdmissionsPage = () => {
-  const router = useRouter();
-
-  const handleRedirect = (url: string) => {
-    router.push(url);
-  };
+const Page = () => {
+  const tabs = [
+    {
+      id: "program-overview",
+      title: " Program Overview",
+      content: <ProgramOverview />,
+    },
+    {
+      id: "eligibility",
+      title: " Eligibility",
+      content: <Eligibility />,
+    },
+    {
+      id: "B-tech-Admission",
+      title: " B.Tech Admission",
+      href: "/b-tech",
+    },
+     {
+      id: "registration-link",
+      title: " Registration Link",
+      content: <RegistrationLink />,
+    },
+    {
+      id: "important-dates",
+      title: " Important Dates",
+      content: <IMPDates />,
+    },
+    {
+      id: "B-tech-fee",
+      title: "B.Tech Fee Structure",
+      href: "/fees-structure",
+    },
+    {
+      id: "faq",
+      title: " FAQ",
+      content: <FAQ />,
+    },
+    {
+      id: "RulesRefundfees",
+      title: "Rules for Refund of Fees",
+      content: <RulesRefundfees />,
+    },
+  ];
 
   return (
     <div className="mainpage-wrapper">
       <InnerpageBanner
-        title="Undergraduate Admissions"
+        title={`B.Tech First Year Admission Procedure`}
         breadcrumbs={[
+          // { label: "Programmes", href: "/programmes" },
           { label: "Admissions" },
-          { label: "Undergraduate Admissions" },
+
+          { label: "First Year Admission" },
         ]}
       />
 
-      <div className="Innerpage_main undergraduate_admissions_page">
-        <div className="container">
-          <div className="programme-wrapper">
-            <div className="heading innerpageheading">
-              Undergraduate Admissions
-            </div>
-
-            <div className="programme-list">
-              {admissionData.map((item) => (
-                <div
-                  key={item.id}
-                  className="programme-card"
-                  onClick={() => handleRedirect(item.pageUrl)}
-                  style={{ cursor: "pointer" }}
-                >
-                  <Row className="align-items-center">
-                    <Col xs={10} md={11}>
-                      <div className="d-flex align-items-center gap-2 gap-sm-3">
-                        <div className="small-icon-box">
-                          <Link size={28} strokeWidth={2} />
-                        </div>
-                        <div className="grow">
-                          <div className="d-flex flex-wrap flex-column flex-md-row align-items-md-center gap-2">
-                            <h5 className="programme-title mb-0">
-                              {item.title}
-                            </h5>
-                          </div>
-                        </div>
-                      </div>
-                    </Col>
-
-                    <Col xs={2} md={1} className="text-end">
-                      <ChevronRight size={30} className="arrow-icon" />
-                    </Col>
-                  </Row>
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
+      <div className="container-fluid py-5">
+        <TabbingSidebar
+          heading="B.Tech First Year Admission"
+          tabs={tabs}
+          defaultActiveTabId="mtech-admission"
+        />
       </div>
     </div>
   );
 };
 
-export default UndergraduateAdmissionsPage;
+export default Page;

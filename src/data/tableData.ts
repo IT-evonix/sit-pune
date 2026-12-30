@@ -3089,6 +3089,264 @@ export const ScholarshipAchievements2020_21Data = [
 ];
 // --------Scholarship Achievements End Here ---------------------------------------
 
+
+
+// --------First Year Page Start Here -------------------------------------------
+export const BTechadmissionProgrammeProfile = [
+  {
+    key: "srNo",
+    title: "Sr. No.",
+  },
+  {
+    key: "schedule",
+    title: "Programme Name for B.Tech First Year",
+  },
+  {
+    key: "SanctionedIntake",
+    title: "Intake 2027-28",
+  },
+];
+export const BTechadmissionProgrammeProfileData = [
+  {
+    srNo: "1",
+    schedule: "B.Tech in Civil Engineering",
+    SanctionedIntake: "60",
+  },
+  {
+    srNo: "2",
+    schedule: "B.Tech in Mechanical Engineering",
+    SanctionedIntake: "60",
+  },
+  {
+    srNo: "3",
+    schedule: "B.Tech in Robotics and Automation",
+    SanctionedIntake: "60",
+  },
+  {
+    srNo: "4",
+    schedule: "B.Tech in Robotics and Artificial Intelligence",
+    SanctionedIntake: "60",
+  },
+  {
+    srNo: "5",
+    schedule: "B.Tech in Electronic and Telecommunication Engineering",
+    SanctionedIntake: "120",
+  },
+  {
+    srNo: "6",
+    schedule: "B.Tech in Computer Science and Engineering",
+    SanctionedIntake: "180",
+  },
+  {
+    srNo: "7",
+    schedule: "B.Tech in Artificial Intelligence and Machine Learning",
+    SanctionedIntake: "180",
+  },
+  {
+    srNo: "8",
+    schedule:
+      "B.Tech in Semiconductor Technology (Proposed for AICTE approval)",
+    SanctionedIntake: "60",
+  },
+  {
+    srNo: "",
+    schedule: "Total",
+    SanctionedIntake: "780",
+    rowClass: "tableshighlight",
+  },
+];
+// --------12th Eligibility & Reservation Policy Start Here -------------------------------------------
+export const BTech12thEligibilityColumns = [
+  {
+    key: "program",
+    title: "Program Name",
+  },
+  {
+    key: "eligibility",
+    title: "Eligibility",
+  },
+  {
+    key: "mandatoryCourses",
+    title: "Mandatory Courses at 10 + 2 level",
+  },
+  {
+    key: "otherCourses",
+    title: "Other relevant course(s) for this discipline",
+  },
+];
+
+const btechEligibilityWithPhysicsMaths = [
+  "Passed 10+2 examination with Physics and Mathematics as compulsory subjects along with one of Chemistry/ Computer Science/ Electronics/ Information Technology/Biology/Informatics Practices/ Biotechnology/Technical Vocational subject/ Agriculture/Engineering Graphics/Business Studies /Entrepreneurship",
+  "Obtained at least 45% marks (40% marks in case of candidates belonging to reserved category) in the above subjects taken together.",
+  "OR",
+  "Passed D.Voc. Stream in the same or allied sector.",
+  "(The University will offer suitable bridge courses such as Mathematics, Physics, Engineering drawing, etc., for the students coming from diverse backgrounds to prepare Level playing field and desired learning outcomes of the programme)",
+].join("\n\n");
+
+const btechEligibilityWithPhysicsChemistryMaths = [
+  "Passed 10+2 examination with Physics, Chemistry and Mathematics as compulsory subjects",
+  "Obtained at least 45% marks (40% marks in case of candidates belonging to reserved category) in the above subjects taken together.",
+  "OR",
+  "Passed D.Voc. Stream in the same or allied sector.",
+  "(The University will offer suitable bridge courses such as Mathematics, Physics, Engineering drawing, etc., for the students coming from diverse backgrounds to prepare Level playing field and desired learning outcomes of the programme)",
+].join("\n\n");
+
+const btechAdditionalEligibilityCourses =
+  "Chemistry/ Computer Science/ Electronics/ Information Technology/Biology/Informatics Practices/ Biotechnology/Technical Vocational subject/ Agriculture/Engineering Graphics/Business Studies /Entrepreneurship";
+
+export const BTech12thEligibilityData = [
+  {
+    program: "B.Tech First Year (Artificial Intelligence and Machine Learning)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsMaths,
+    mandatoryCourses: "Physics, Maths",
+    otherCourses: btechAdditionalEligibilityCourses,
+  },
+  {
+    program: "B.Tech First Year (Civil Engineering)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsChemistryMaths,
+    mandatoryCourses: "Physics, Chemistry, Maths",
+    otherCourses: "Not Applicable",
+  },
+  {
+    program: "B.Tech First Year (Computer Science and Engineering)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsMaths,
+    mandatoryCourses: "Physics, Maths",
+    otherCourses: btechAdditionalEligibilityCourses,
+  },
+  {
+    program:
+      "B.Tech First Year (Electronics and Telecommunication Engineering)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsMaths,
+    mandatoryCourses: "Physics, Maths",
+    otherCourses: btechAdditionalEligibilityCourses,
+  },
+  {
+    program: "B.Tech First Year (Mechanical Engineering)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsChemistryMaths,
+    mandatoryCourses: "Physics, Chemistry, Maths",
+    otherCourses: "Not Applicable",
+  },
+  {
+    program: "B.Tech First Year (Robotics and Automation)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsChemistryMaths,
+    mandatoryCourses: "Physics, Chemistry, Maths",
+    otherCourses: "Not Applicable",
+  },
+  {
+    program: "B.Tech First Year (Robotics and Artificial Intelligence)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsChemistryMaths,
+    mandatoryCourses: "Physics, Chemistry, Maths",
+    otherCourses: "Not Applicable",
+  },
+  {
+    program: "B.Tech First Year (Semiconductor Technology)",
+    programNote: "(Proposed for AICTE approval)",
+    studentType: "Indian Students",
+    eligibility: btechEligibilityWithPhysicsMaths,
+    mandatoryCourses: "Physics, Maths",
+    otherCourses: btechAdditionalEligibilityCourses,
+  },
+  {
+    program: "B.Tech First Year (All programs)",
+    studentType: "International Students",
+    eligibility:
+      "International Students' eligibility as per SCIE norms. Please follow link",
+    eligibilityLink: "https://www.scie.ac.in/",
+    mandatoryCourses: "",
+    otherCourses: "",
+  },
+];
+
+
+
+export const BTech12thReservationPolicyTitle =
+  "Reservation Policy for all programs";
+
+export const BTech12thReservationPolicyData = [
+  {
+    policy: "I. Within the sanctioned intake",
+    categoryOne: "a) SC (In Percentage)",
+    categoryTwo: "b) ST (In Percentage)",
+    categoryThree: "c) Persons with Disabilities(PwD) (In Percentage)",
+    categoryFour: "d) NRI (In Percentage)",
+  },
+  {
+    policy: "",
+    categoryOne: "15",
+    categoryTwo: "7.5",
+    categoryThree: "3",
+    categoryFour: "5",
+  },
+  {
+    policy: "II. Over and above the sanctioned intake",
+    categoryOne:
+      "a) Kashmiri Migrants (In Seats with a maximum of 10 seats in the Institute)",
+    categoryTwo:
+      "b) Foreign National /Overseas Citizen of India /children of the Indian Workers in the Gulf countries. (In percentage per course)",
+    categoryThree: "",
+    categoryFour: "",
+  },
+  {
+    policy: "",
+    categoryOne: "2",
+    categoryTwo: "15",
+    categoryThree: "",
+    categoryFour: "",
+  },
+];
+
+
+// --------Important Dates Start Here ---------------------------------------
+export const BtechIMPSchedule = [
+  {
+    key: "schedule",
+    title: "Details for B.Tech",
+  },
+  {
+    key: "SanctionedIntake",
+    title: "Date",
+  },
+];
+export const BtechIMPScheduleDate = [
+  {
+    schedule: "SITEEE Registration commences on",
+    SanctionedIntake: "Dec, 2026",
+  },
+  {
+    schedule: "JEE(Main)/Any State Registration commences on",
+    SanctionedIntake: "4th Nov 2026",
+  },
+  {
+    schedule: "Last date of Online registration",
+    SanctionedIntake: "15th Sep 2027",
+  },
+  {
+    schedule: "Declaration of First Merit List of JEE/Any State",
+    SanctionedIntake: "20th April 2027",
+  },
+  {
+    schedule: "SITEEE Exam",
+    SanctionedIntake: "May 2027",
+  },
+  {
+    schedule: "Declaration of First Merit List of SITEEE",
+    SanctionedIntake: "May 2027",
+  },
+  {
+    schedule: "Programme Commencement",
+    SanctionedIntake: "19th July 2027",
+  },
+ 
+];
+
+// --------First Year Page End Here -------------------------------------------
 // --------Lateral Entry Page Start Here ---------------------------------------
 export const AdmissionprocessSchedule = [
   {
