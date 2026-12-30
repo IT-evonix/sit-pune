@@ -14,9 +14,19 @@ const Page = () => {
       content: <ProgramOverview />,
     },
     {
+      id: "direct-second-year-admission",
+      title: " Direct Second Year Admission",
+      href: "/lateral-entry",
+    },
+    {
       id: "imp-of-students",
       title: " Eligibility",
       content: <Eligibility />,
+    },
+    {
+      id: "direct-second-year-admission-fee",
+      title: "Direct Second Year Fee Structure",
+      href: "/fees-structure",
     },
     {
       id: "scholarship-details",

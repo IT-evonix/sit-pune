@@ -12,8 +12,8 @@ import WebsitePopups from "@/components/WebsitePopups";
 
 
 export const metadata: Metadata = {
-  title: "SIT | Home Page",
-  description: "SIT Pune is one of the best engineering colleges in Pune for B Tech programs. Explore top B Tech colleges in Pune, courses, infrastructure, and career growth.",
+  title: "Teknovace | Paint Manufacturers & Supplier Company in Pune, India",
+  description: "Are you searching for a paint manufacturer and supplier company in Pune, India? Teknovace is one of the best paint manufacturers companies in India.",
 };
 
 export default function RootLayout({
